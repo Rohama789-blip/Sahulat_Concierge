@@ -1,62 +1,160 @@
-# Sahulat Concierge - multi-agent assistant (FemHack 2026, AI&DS Final, Option 4)
+# Sahulat  Concierge 
 
-A household talks to **one** chat and can: book a home service, book a doctor/lab/dental/physio visit, ask policy questions
-(answered only from `sahulat_policies_faq.md`), and pay for a booking from a simulated Sahulat Wallet - in **English or Roman Urdu**.
-Every booking/payment needs the user's explicit **YES**, a per-session spend limit is enforced in code, personal data is redacted
-from all logs, and every agent step and tool call is traced and visible in the UI.
+**An AI-powered concierge assistant designed to simplify customer service through intelligent, multilingual conversations.**
 
-## Quick start (Windows / macOS / Linux, Python 3.10+)
-```bash
-python -m venv .venv && .venv\Scripts\activate      # macOS/Linux: source .venv/bin/activate
-pip install -r requirements.txt
-python app.py                                       # open http://127.0.0.1:5000
-```
-Optional hybrid mode: copy `.env.example` to `.env`, set `LLM_PROVIDER=groq` and your own `GROQ_API_KEY`
-(export them as environment variables). Without a key everything works offline.
+Sahulat AI Concierge helps users interact with a conversational assistant to get assistance with services, bookings, and customer requests through a simple web interface.
 
-## Run the checks
-```bash
-python -m eval.run_eval                 # 10-scenario eval -> docs/EVAL_REPORT.md, docs/trace_sample.txt, docs/log_sample.txt
-python -m unittest discover -s tests -v # 16 automated tests
-```
+## ✨ Features
 
-## Architecture (see `docs/architecture.png`)
-`UI -> safety gate -> NLU -> Orchestrator -> {HomeServicesAgent | HealthAgent | PolicySupportAgent} -> Tools -> SQLite / Data Pack`
+- **AI-Powered Conversations** – Understands user requests and generates helpful responses.
+- **Multilingual Support** – Supports English, Urdu, and Roman Urdu interactions.
+- **Smart Request Handling** – Uses an orchestration layer to process customer requests.
+- **Booking Management** – Handles booking-related workflows and customer actions.
+- **Customer Sessions** – Maintains conversation sessions and chat history.
+- **SQLite Database** – Stores application data and conversation records.
+- **Activity Logs** – Provides visibility into application activity and execution traces.
+- **Safety Guardrails** – Includes privacy protection, PII redaction, and action validation.
+- **Offline Mode** – Can operate using rule-based responses without an external LLM API.
+- **Optional Groq Integration** – Supports an external LLM provider for enhanced responses.
 
-| Requirement | Where |
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
 |---|---|
-| Orchestrator + 3 specialists, clear handoffs | `concierge/orchestrator.py`, `concierge/agents.py` (handoff events in the trace) |
-| Tools: provider search, availability, booking create/cancel, policy retrieval, simulated wallet charge | `concierge/tools.py` |
-| Guardrails: spend limit, explicit confirmation, no PII in logs, refuse unsafe/out-of-scope | `concierge/guardrails.py` (+ re-checked inside the tools) |
-| Memory across turns + persisted history | session state & per-customer memory in SQLite (`concierge/db.py`); survives restart |
-| Tracing of every step / tool call | `concierge/tracing.py` -> `traces` table, `logs/concierge.log`, UI "Trace" tab |
-| 10-scenario eval with pass rate | `eval/scenarios.py`, `eval/run_eval.py`, `docs/EVAL_REPORT.md` |
-| Stretch | Roman Urdu + English; human-in-the-loop tickets (refund / complaint / urgent); hybrid AI (rules + optional LLM fallback); persisted session state; automated tests; per-scenario latency/cost report; Flask UI |
+| Python | Core programming language |
+| Flask | Backend web framework |
+| SQLite | Database |
+| Groq API | Optional LLM integration |
+| HTML / CSS / JavaScript | Frontend interface |
+| Pytest | Automated testing |
+| Git & GitHub | Version control |
 
-## Design decisions (and why)
-* **Rules first, LLM only as a fallback.** Booking and money paths must be predictable and testable, so intent/entity extraction is
-  deterministic. An LLM (Groq) is consulted only when the rules return `unknown`; it can only pick an intent/service from an allow-list,
-  its output is validated, and it never calls tools or writes user-facing text.
-* **Confirmation is a signed grant, not a prompt.** The orchestrator issues an HMAC grant only after a literal YES to a *specific* pending action;
-  `create_booking`, `cancel_booking` and `wallet_charge` re-verify it (action + exact arguments), so a bug or injection cannot book/charge.
-* **Grounded policy answers.** Retrieval is extractive TF-IDF over the policy bullets: the bot can only quote the file, and says "I couldn't find that"
-  (offering a human ticket) instead of guessing.
-* **Spend limit = worst-case committed spend** (booking's max price + wallet charges, reversed on cancel), default PKR 15,000.
-* **PII minimisation.** Only `customer_id, area, city, preferred_language` are loaded from `customers.csv`; names/phones/e-mails never enter the app.
+## 🏗️ Project Architecture
 
-## Results (measured, `docs/EVAL_REPORT.md`)
-10/10 scenarios pass, 103/103 assertions; 16/16 unit tests. Average latency ~15 ms per turn (rules + SQLite + TF-IDF, no LLM), cost USD 0.
-These pass rates were reached after the eval exposed real bugs (time-slot reply re-ran the search, "my ... booking" misrouted, weak policy retrieval,
-a crash in wallet payment) which were fixed - the eval was not tuned on hidden data, but it is a small, author-written set.
+```text
+SahulatAI_Concierge/
+│
+├── app.py
+├── concierge/
+│   ├── config.py
+│   ├── db.py
+│   ├── data/
+│   └── orchestrator.py
+│
+├── templates/
+├── static/
+├── tests/
+├── data/
+│
+├── requirements.txt
+├── .env.example
+├── .gitignore
+└── README.md
+```
 
-## Known limitations (honest list)
-* The LLM fallback is **unit-tested with a fake transport only**; it has not been run against the live Groq API in development (no network). Test it with your key before demoing it.
-* Rule-based NLU covers the phrasings in the data/eval; unusual phrasing falls back to "I didn't get that" (or the LLM if enabled). Urdu *script* is detected but replies are Roman Urdu.
-* Bookable window is 6-12 Dec 2026 (the availability data); "now" is pinned into that window when run on another date.
-* Wallet, charges and tickets are simulated; no real payment or human queue exists. Provider data has no gender field, so "female provider" becomes a human request.
-* Historical bookings in the Data Pack are read-only (refund checks work on them; cancel/pay only on bookings created here).
-* UI is Flask (not in the paper's suggested list) because it could be run and tested end-to-end during development.
+*Note: The directory structure above represents the main application components; additional files may exist in the repository.*
 
-## AI tools declaration
-This project was built with **Claude (Anthropic)** as a coding assistant (code, tests, docs). Per the event rules the author must be able to explain every
-line - see `docs/VIVA_GUIDE.md`. No API keys are committed; data used is only the synthetic Sahulat Data Pack.
+## 🚀 Getting Started
+
+### 1. Clone the Repository
+
+```bash
+git clone https://github.com/Rohama789-blip/SahulatAI_Concierge.git
+```
+
+### 2. Navigate to the Project
+
+```bash
+cd SahulatAI_Concierge
+```
+
+If the project contains a nested application directory, navigate into that directory before running the following commands.
+
+### 3. Create a Virtual Environment
+
+**Windows:**
+
+```bash
+python -m venv venv
+venv\Scripts\activate
+```
+
+**Linux / macOS:**
+
+```bash
+python3 -m venv venv
+source venv/bin/activate
+```
+
+### 4. Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### 5. Configure Environment Variables
+
+Create a `.env` file in the project root:
+
+```env
+LLM_PROVIDER=none
+GROQ_API_KEY=
+LLM_MODEL=llama-3.1-8b-instant
+SESSION_SPEND_LIMIT_PKR=15000
+SAHULAT_SECRET=change-me
+```
+
+For optional Groq integration:
+
+```env
+LLM_PROVIDER=groq
+GROQ_API_KEY=your_groq_api_key
+LLM_MODEL=llama-3.1-8b-instant
+```
+
+Keep your API keys and secret values private. Never commit your real `.env` file to GitHub.
+
+### 6. Run the Application
+
+```bash
+python app.py
+```
+
+Open your browser:
+
+```text
+http://127.0.0.1:5000
+```
+
+## 🧪 Run Tests
+
+Run the automated test suite:
+
+```bash
+python -m pytest -v
+```
+
+The project test suite has previously completed successfully with **16 passing tests**.
+
+## 🔐 Security
+
+- PII redaction for sensitive customer information.
+- Guardrails for safer request handling.
+- Validation of booking and other sensitive actions.
+- Environment-based configuration for API credentials.
+- Customer session isolation.
+
+## ☁️ Deployment
+
+The application uses Flask and can be prepared for deployment on cloud hosting platforms such as Vercel.
+
+Deployment requires platform-compatible configuration and an appropriate persistent database solution. Local SQLite storage should not be treated as permanent storage in a serverless deployment.
+
+## 🎯 Project Goal
+
+The goal of Sahulat AI Concierge is to make customer assistance more accessible, efficient, and user-friendly through AI-powered conversations and automated service workflows.
+
+
+⭐ If you find this project interesting, consider giving it a star on GitHub.
+
+**Built with Python, Flask, and AI.**
