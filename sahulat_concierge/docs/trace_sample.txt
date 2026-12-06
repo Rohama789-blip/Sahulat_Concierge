@@ -1,0 +1,24 @@
+TRACE SAMPLE - scenario S01 (every agent step and tool call)
+
+[message     ] Orchestrator         user_message                             {"text": "I need an electrician in DHA on 7 Dec", "turn": 1}
+[nlu         ] Orchestrator         parsed                                   {"intent": "book", "service": "S002", "area": "DHA", "date": "2026-12-07", "time": null, "booking_id": null, "amount": null, "lang": "en"}
+[handoff     ] Orchestrator         Orchestrator->HomeServicesAgent             {"reason": "intent=book"}
+[memory      ] HomeServicesAgent    write                                    {"key": "area", "value": "DHA"}
+[tool        ] HomeServicesAgent    provider_search                  3.9 ms  {"args": {"service_id": "S002", "area": "DHA"}, "result": {"count": 2}}
+[tool        ] HomeServicesAgent    check_availability               2.2 ms  {"args": {"providers": 2, "date": "2026-12-07", "time_range": null}, "result": {"providers_with_slots": 2}}
+[message     ] HomeServicesAgent    assistant_reply                 35.5 ms  {"text": "Electrician in DHA on Mon 7 Dec (best rated first):\n1) Amna Farooqui - rating 4.89, Verified, 5 yrs experience - slots: 09:00, 17:00\n2) Faisal Memon - rating 3.68, Verified, 12 yrs experience - slots: 19:00\nReply with
+[message     ] Orchestrator         user_message                             {"text": "1", "turn": 2}
+[nlu         ] Orchestrator         parsed                                   {"intent": "continue_flow", "service": null, "area": null, "date": null, "time": null, "booking_id": null, "amount": null, "lang": "en"}
+[handoff     ] Orchestrator         Orchestrator->HomeServicesAgent             {"reason": "intent=continue_flow"}
+[message     ] HomeServicesAgent    assistant_reply                 14.5 ms  {"text": "Amna Farooqui has several free slots: 09:00, 17:00. Which time do you want? (e.g. '13:00' or '1pm')"}
+[message     ] Orchestrator         user_message                             {"text": "09:00", "turn": 3}
+[nlu         ] Orchestrator         parsed                                   {"intent": "continue_flow", "service": null, "area": null, "date": null, "time": [9, 10], "booking_id": null, "amount": null, "lang": "en"}
+[handoff     ] Orchestrator         Orchestrator->HomeServicesAgent             {"reason": "intent=continue_flow"}
+[confirmation] HomeServicesAgent    requested                                {"action": "create_booking", "args": {"customer_id": "C00002", "provider_id": "P0037", "service_id": "S002", "area": "DHA", "date": "2026-12-07", "slot": "09:00"}}
+[message     ] HomeServicesAgent    assistant_reply                 16.3 ms  {"text": "Please confirm this booking:\n- Service: Electrician\n- Provider: Amna Farooqui (Verified)\n- When: Mon 7 Dec at 09:00\n- Area: DHA\n- Estimated price: PKR 800-3000 (the provider confirms the final quote before starting)
+[message     ] Orchestrator         user_message                             {"text": "yes", "turn": 4}
+[nlu         ] Orchestrator         parsed                                   {"intent": "yes", "service": null, "area": null, "date": null, "time": null, "booking_id": null, "amount": null, "lang": "en"}
+[confirmation] Orchestrator         user_confirmed                           {"action": "create_booking"}
+[tool        ] HomeServicesAgent    create_booking                   5.0 ms  {"args": {"customer_id": "C00002", "provider_id": "P0037", "service_id": "S002", "area": "DHA", "date": "2026-12-07", "slot": "09:00"}, "result": {"booking_id": "SB000001"}}
+[memory      ] HomeServicesAgent    write                                    {"key": "last_service", "value": "Electrician"}
+[message     ] HomeServicesAgent    assistant_reply                 24.2 ms  {"text": "Booked! Your booking ID is SB000001. Amna Farooqui will come to DHA on Mon 7 Dec at 09:00. Estimated PKR 800-3000; pay cash on service, or say 'pay SB000001 with wallet'. Free cancellation up to 2 hours before the slot."

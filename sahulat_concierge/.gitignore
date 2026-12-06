@@ -1,0 +1,7 @@
+.env
+storage/*.db
+logs/*.log
+eval/eval.db
+eval/eval.log
+__pycache__/
+*.pyc

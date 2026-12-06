@@ -1,0 +1,29 @@
+digraph G {
+  rankdir=TB; nodesep=0.35; ranksep=0.5; fontname="Helvetica"; node [fontname="Helvetica", fontsize=11, shape=box, style="rounded,filled", fillcolor="#ffffff", color="#475569"];
+  edge [fontname="Helvetica", fontsize=9, color="#475569"];
+  user [label="Customer\n(English / Roman Urdu)", shape=ellipse, fillcolor="#e0f2fe"];
+  ui [label="Flask web UI\nchat + live trace + bookings/memory/logs", fillcolor="#e0f2fe"];
+  subgraph cluster_core { label="Concierge core (Python)"; style="rounded,dashed"; color="#0b7a5b"; fontname="Helvetica";
+    guard [label="1. Safety gate\nPII redaction, injection / unsafe /\nPII-exfil / off-topic checks", fillcolor="#fef3c7"];
+    nlu [label="2. NLU (rules first)\nintent, entities, language", fillcolor="#ede9fe"];
+    llm [label="optional LLM fallback\n(only if intent = unknown;\nallow-listed JSON output)", fillcolor="#f1f5f9", style="rounded,filled,dashed"];
+    orch [label="3. Orchestrator\nconfirmation state, routing,\nhandoffs between agents", fillcolor="#d1fae5"];
+    home [label="HomeServicesAgent", fillcolor="#d1fae5"]; health [label="HealthAgent", fillcolor="#d1fae5"]; supp [label="PolicySupportAgent\npolicy RAG, refunds, wallet,\ncomplaints, human handoff", fillcolor="#d1fae5"];
+    tools [label="Tools (re-check guardrails)\nprovider_search - check_availability\ncreate/cancel_booking - wallet_charge\nretrieve_policy - get/list_booking\ncreate_handoff", fillcolor="#dbeafe"];
+    grant [label="Confirmation grant\nHMAC-signed, issued only after\nthe user's literal YES", fillcolor="#fef3c7"];
+    trace [label="Tracer + redacting logger", fillcolor="#fce7f3"];
+  }
+  data [label="Sahulat Data Pack (read-only)\nproviders, services, availability,\ncustomers (area/lang only), policies FAQ", shape=cylinder, fillcolor="#f1f5f9"];
+  rag [label="TF-IDF policy index\n(extractive = grounded)", fillcolor="#dbeafe"];
+  sql [label="SQLite storage\nbookings - memory - wallets - charges\nhandoffs - sessions - messages - traces", shape=cylinder, fillcolor="#fde68a"];
+  human [label="Human support agent\n(ticket queue)", shape=ellipse, fillcolor="#fee2e2"];
+  logf [label="logs/concierge.log\n(PII-redacted)", shape=note, fillcolor="#fce7f3"];
+  user -> ui -> guard -> nlu -> orch;
+  nlu -> llm [style=dashed, label="unknown"]; llm -> orch [style=dashed];
+  orch -> home; orch -> health; orch -> supp [label="handoff"];
+  orch -> grant [label="YES"]; grant -> tools [label="grant"];
+  home -> tools; health -> tools; supp -> tools;
+  tools -> data; tools -> rag; rag -> data; tools -> sql; orch -> sql [label="session state"];
+  supp -> human [label="ticket"];
+  guard -> trace; orch -> trace; tools -> trace; trace -> sql; trace -> logf;
+}

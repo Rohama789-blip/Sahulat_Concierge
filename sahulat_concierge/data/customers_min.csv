@@ -1,0 +1,1201 @@
+customer_id,area,city,preferred_language
+C00001,North Nazimabad,Karachi,Roman Urdu
+C00002,Gulshan-e-Iqbal,Karachi,English
+C00003,FB Area,Karachi,English
+C00004,Lyari,Karachi,Roman Urdu
+C00005,Saddar,Karachi,English
+C00006,Gulistan-e-Johar,Karachi,English
+C00007,Malir,Karachi,Roman Urdu
+C00008,Nazimabad,Karachi,Roman Urdu
+C00009,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00010,Gulistan-e-Johar,Karachi,English
+C00011,FB Area,Karachi,Roman Urdu
+C00012,Saddar,Karachi,English
+C00013,Gulistan-e-Johar,Karachi,English
+C00014,Malir,Karachi,Urdu
+C00015,Saddar,Karachi,English
+C00016,Korangi,Karachi,English
+C00017,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00018,DHA,Karachi,Roman Urdu
+C00019,FB Area,Karachi,Roman Urdu
+C00020,Nazimabad,Karachi,Urdu
+C00021,PECHS,Karachi,Urdu
+C00022,DHA,Karachi,English
+C00023,PECHS,Karachi,Urdu
+C00024,Gulistan-e-Johar,Karachi,English
+C00025,Gulistan-e-Johar,Karachi,Roman Urdu
+C00026,FB Area,Karachi,English
+C00027,Lyari,Karachi,English
+C00028,FB Area,Karachi,Urdu
+C00029,Malir,Karachi,English
+C00030,Malir,Karachi,Urdu
+C00031,DHA,Karachi,Roman Urdu
+C00032,DHA,Karachi,Roman Urdu
+C00033,Korangi,Karachi,Urdu
+C00034,Nazimabad,Karachi,Roman Urdu
+C00035,FB Area,Karachi,English
+C00036,FB Area,Karachi,Urdu
+C00037,Nazimabad,Karachi,Urdu
+C00038,Gulshan-e-Iqbal,Karachi,Urdu
+C00039,Gulshan-e-Iqbal,Karachi,English
+C00040,Gulistan-e-Johar,Karachi,Urdu
+C00041,Malir,Karachi,Roman Urdu
+C00042,Korangi,Karachi,Roman Urdu
+C00043,Lyari,Karachi,Urdu
+C00044,North Nazimabad,Karachi,Roman Urdu
+C00045,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00046,Nazimabad,Karachi,Urdu
+C00047,FB Area,Karachi,English
+C00048,Saddar,Karachi,English
+C00049,Malir,Karachi,Urdu
+C00050,FB Area,Karachi,Urdu
+C00051,FB Area,Karachi,Urdu
+C00052,Lyari,Karachi,English
+C00053,Korangi,Karachi,Roman Urdu
+C00054,North Nazimabad,Karachi,Roman Urdu
+C00055,PECHS,Karachi,English
+C00056,Clifton,Karachi,English
+C00057,Malir,Karachi,Roman Urdu
+C00058,Clifton,Karachi,Urdu
+C00059,Clifton,Karachi,Urdu
+C00060,North Nazimabad,Karachi,Roman Urdu
+C00061,Lyari,Karachi,English
+C00062,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00063,North Nazimabad,Karachi,Roman Urdu
+C00064,Gulistan-e-Johar,Karachi,Roman Urdu
+C00065,FB Area,Karachi,Urdu
+C00066,North Nazimabad,Karachi,Roman Urdu
+C00067,DHA,Karachi,Urdu
+C00068,PECHS,Karachi,Urdu
+C00069,Gulistan-e-Johar,Karachi,Roman Urdu
+C00070,North Nazimabad,Karachi,Urdu
+C00071,DHA,Karachi,Urdu
+C00072,North Nazimabad,Karachi,English
+C00073,FB Area,Karachi,Urdu
+C00074,DHA,Karachi,Roman Urdu
+C00075,FB Area,Karachi,English
+C00076,Clifton,Karachi,Roman Urdu
+C00077,Gulshan-e-Iqbal,Karachi,English
+C00078,Gulistan-e-Johar,Karachi,Urdu
+C00079,PECHS,Karachi,English
+C00080,Nazimabad,Karachi,Roman Urdu
+C00081,FB Area,Karachi,English
+C00082,PECHS,Karachi,English
+C00083,Nazimabad,Karachi,Urdu
+C00084,Clifton,Karachi,Urdu
+C00085,Saddar,Karachi,Roman Urdu
+C00086,Malir,Karachi,Roman Urdu
+C00087,PECHS,Karachi,Roman Urdu
+C00088,Clifton,Karachi,Roman Urdu
+C00089,FB Area,Karachi,Roman Urdu
+C00090,Malir,Karachi,Roman Urdu
+C00091,Clifton,Karachi,Urdu
+C00092,Clifton,Karachi,Roman Urdu
+C00093,Saddar,Karachi,English
+C00094,Gulistan-e-Johar,Karachi,English
+C00095,PECHS,Karachi,Urdu
+C00096,Gulistan-e-Johar,Karachi,English
+C00097,Gulshan-e-Iqbal,Karachi,English
+C00098,Clifton,Karachi,English
+C00099,North Nazimabad,Karachi,Roman Urdu
+C00100,Malir,Karachi,Urdu
+C00101,DHA,Karachi,Roman Urdu
+C00102,DHA,Karachi,English
+C00103,FB Area,Karachi,Urdu
+C00104,Gulistan-e-Johar,Karachi,Urdu
+C00105,Korangi,Karachi,Urdu
+C00106,Saddar,Karachi,Urdu
+C00107,DHA,Karachi,Urdu
+C00108,PECHS,Karachi,Roman Urdu
+C00109,PECHS,Karachi,English
+C00110,DHA,Karachi,Roman Urdu
+C00111,DHA,Karachi,Roman Urdu
+C00112,Lyari,Karachi,Roman Urdu
+C00113,Malir,Karachi,Urdu
+C00114,DHA,Karachi,Roman Urdu
+C00115,North Nazimabad,Karachi,Roman Urdu
+C00116,North Nazimabad,Karachi,Urdu
+C00117,Nazimabad,Karachi,English
+C00118,Nazimabad,Karachi,Roman Urdu
+C00119,Malir,Karachi,English
+C00120,PECHS,Karachi,Urdu
+C00121,Lyari,Karachi,Urdu
+C00122,FB Area,Karachi,English
+C00123,FB Area,Karachi,Urdu
+C00124,Gulistan-e-Johar,Karachi,English
+C00125,Gulistan-e-Johar,Karachi,Roman Urdu
+C00126,DHA,Karachi,English
+C00127,Gulistan-e-Johar,Karachi,English
+C00128,Korangi,Karachi,Urdu
+C00129,DHA,Karachi,Roman Urdu
+C00130,Clifton,Karachi,Roman Urdu
+C00131,Lyari,Karachi,Roman Urdu
+C00132,DHA,Karachi,Roman Urdu
+C00133,Saddar,Karachi,Urdu
+C00134,Lyari,Karachi,Roman Urdu
+C00135,FB Area,Karachi,English
+C00136,Saddar,Karachi,Urdu
+C00137,Clifton,Karachi,Roman Urdu
+C00138,North Nazimabad,Karachi,Urdu
+C00139,Lyari,Karachi,Urdu
+C00140,Korangi,Karachi,English
+C00141,Lyari,Karachi,Roman Urdu
+C00142,North Nazimabad,Karachi,English
+C00143,Nazimabad,Karachi,Roman Urdu
+C00144,North Nazimabad,Karachi,Roman Urdu
+C00145,Clifton,Karachi,Roman Urdu
+C00146,FB Area,Karachi,Roman Urdu
+C00147,PECHS,Karachi,Urdu
+C00148,Korangi,Karachi,Urdu
+C00149,Malir,Karachi,Roman Urdu
+C00150,Korangi,Karachi,English
+C00151,Gulistan-e-Johar,Karachi,Urdu
+C00152,DHA,Karachi,English
+C00153,FB Area,Karachi,Roman Urdu
+C00154,Gulshan-e-Iqbal,Karachi,English
+C00155,FB Area,Karachi,English
+C00156,DHA,Karachi,Urdu
+C00157,PECHS,Karachi,English
+C00158,Gulistan-e-Johar,Karachi,English
+C00159,Malir,Karachi,Urdu
+C00160,Malir,Karachi,Urdu
+C00161,Saddar,Karachi,English
+C00162,Nazimabad,Karachi,Urdu
+C00163,Lyari,Karachi,English
+C00164,PECHS,Karachi,Urdu
+C00165,Clifton,Karachi,Roman Urdu
+C00166,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00167,Malir,Karachi,Roman Urdu
+C00168,Malir,Karachi,Roman Urdu
+C00169,Korangi,Karachi,Roman Urdu
+C00170,Malir,Karachi,English
+C00171,DHA,Karachi,Urdu
+C00172,North Nazimabad,Karachi,English
+C00173,Nazimabad,Karachi,English
+C00174,Saddar,Karachi,English
+C00175,DHA,Karachi,English
+C00176,Malir,Karachi,Roman Urdu
+C00177,Clifton,Karachi,Roman Urdu
+C00178,DHA,Karachi,Roman Urdu
+C00179,Saddar,Karachi,English
+C00180,Nazimabad,Karachi,English
+C00181,North Nazimabad,Karachi,Urdu
+C00182,Korangi,Karachi,Urdu
+C00183,DHA,Karachi,Roman Urdu
+C00184,Gulistan-e-Johar,Karachi,English
+C00185,FB Area,Karachi,Urdu
+C00186,North Nazimabad,Karachi,Urdu
+C00187,PECHS,Karachi,Roman Urdu
+C00188,Saddar,Karachi,Urdu
+C00189,DHA,Karachi,Roman Urdu
+C00190,Saddar,Karachi,Roman Urdu
+C00191,North Nazimabad,Karachi,Roman Urdu
+C00192,FB Area,Karachi,English
+C00193,PECHS,Karachi,English
+C00194,Gulshan-e-Iqbal,Karachi,Urdu
+C00195,Korangi,Karachi,Roman Urdu
+C00196,FB Area,Karachi,Urdu
+C00197,DHA,Karachi,English
+C00198,North Nazimabad,Karachi,Roman Urdu
+C00199,Korangi,Karachi,Urdu
+C00200,Saddar,Karachi,Urdu
+C00201,DHA,Karachi,Urdu
+C00202,Saddar,Karachi,Roman Urdu
+C00203,Lyari,Karachi,English
+C00204,Saddar,Karachi,Urdu
+C00205,FB Area,Karachi,Urdu
+C00206,PECHS,Karachi,Roman Urdu
+C00207,DHA,Karachi,Roman Urdu
+C00208,North Nazimabad,Karachi,Roman Urdu
+C00209,Gulistan-e-Johar,Karachi,Urdu
+C00210,Saddar,Karachi,English
+C00211,Malir,Karachi,Roman Urdu
+C00212,Lyari,Karachi,Roman Urdu
+C00213,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00214,Gulistan-e-Johar,Karachi,English
+C00215,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00216,Malir,Karachi,English
+C00217,DHA,Karachi,English
+C00218,Gulshan-e-Iqbal,Karachi,Urdu
+C00219,Clifton,Karachi,English
+C00220,Korangi,Karachi,English
+C00221,Malir,Karachi,English
+C00222,Gulistan-e-Johar,Karachi,Urdu
+C00223,North Nazimabad,Karachi,English
+C00224,Gulistan-e-Johar,Karachi,Roman Urdu
+C00225,Clifton,Karachi,Urdu
+C00226,Korangi,Karachi,Roman Urdu
+C00227,Korangi,Karachi,Urdu
+C00228,Nazimabad,Karachi,English
+C00229,DHA,Karachi,Roman Urdu
+C00230,Malir,Karachi,Roman Urdu
+C00231,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00232,Lyari,Karachi,English
+C00233,Lyari,Karachi,Roman Urdu
+C00234,FB Area,Karachi,Roman Urdu
+C00235,Saddar,Karachi,Urdu
+C00236,North Nazimabad,Karachi,Roman Urdu
+C00237,Lyari,Karachi,Roman Urdu
+C00238,Malir,Karachi,Roman Urdu
+C00239,FB Area,Karachi,English
+C00240,Gulshan-e-Iqbal,Karachi,English
+C00241,Lyari,Karachi,Roman Urdu
+C00242,Gulistan-e-Johar,Karachi,Urdu
+C00243,Lyari,Karachi,English
+C00244,DHA,Karachi,English
+C00245,FB Area,Karachi,English
+C00246,Nazimabad,Karachi,Roman Urdu
+C00247,DHA,Karachi,English
+C00248,Korangi,Karachi,English
+C00249,Lyari,Karachi,English
+C00250,DHA,Karachi,English
+C00251,Clifton,Karachi,Roman Urdu
+C00252,Lyari,Karachi,Roman Urdu
+C00253,FB Area,Karachi,English
+C00254,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00255,Malir,Karachi,Roman Urdu
+C00256,Gulistan-e-Johar,Karachi,Urdu
+C00257,Saddar,Karachi,Urdu
+C00258,North Nazimabad,Karachi,Urdu
+C00259,Nazimabad,Karachi,Urdu
+C00260,Korangi,Karachi,Urdu
+C00261,FB Area,Karachi,Urdu
+C00262,Nazimabad,Karachi,Urdu
+C00263,Gulshan-e-Iqbal,Karachi,Urdu
+C00264,Clifton,Karachi,Urdu
+C00265,Nazimabad,Karachi,Urdu
+C00266,Gulistan-e-Johar,Karachi,English
+C00267,Clifton,Karachi,Roman Urdu
+C00268,North Nazimabad,Karachi,English
+C00269,Nazimabad,Karachi,Urdu
+C00270,Clifton,Karachi,Urdu
+C00271,Nazimabad,Karachi,Urdu
+C00272,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00273,Gulistan-e-Johar,Karachi,Urdu
+C00274,FB Area,Karachi,English
+C00275,DHA,Karachi,English
+C00276,FB Area,Karachi,Urdu
+C00277,Nazimabad,Karachi,English
+C00278,Lyari,Karachi,Roman Urdu
+C00279,DHA,Karachi,Roman Urdu
+C00280,Lyari,Karachi,English
+C00281,Clifton,Karachi,English
+C00282,Korangi,Karachi,Roman Urdu
+C00283,Lyari,Karachi,English
+C00284,Lyari,Karachi,Roman Urdu
+C00285,Saddar,Karachi,Roman Urdu
+C00286,Korangi,Karachi,Urdu
+C00287,Korangi,Karachi,Urdu
+C00288,North Nazimabad,Karachi,Urdu
+C00289,Gulistan-e-Johar,Karachi,Roman Urdu
+C00290,DHA,Karachi,English
+C00291,Saddar,Karachi,Urdu
+C00292,Korangi,Karachi,Roman Urdu
+C00293,Saddar,Karachi,Roman Urdu
+C00294,Nazimabad,Karachi,Urdu
+C00295,Saddar,Karachi,English
+C00296,Nazimabad,Karachi,English
+C00297,Saddar,Karachi,Urdu
+C00298,Nazimabad,Karachi,English
+C00299,Malir,Karachi,Urdu
+C00300,DHA,Karachi,Urdu
+C00301,DHA,Karachi,Urdu
+C00302,Clifton,Karachi,Roman Urdu
+C00303,FB Area,Karachi,English
+C00304,North Nazimabad,Karachi,Urdu
+C00305,North Nazimabad,Karachi,Roman Urdu
+C00306,Saddar,Karachi,English
+C00307,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00308,North Nazimabad,Karachi,Urdu
+C00309,Korangi,Karachi,Urdu
+C00310,Lyari,Karachi,Urdu
+C00311,Clifton,Karachi,Urdu
+C00312,Clifton,Karachi,Roman Urdu
+C00313,Gulistan-e-Johar,Karachi,Roman Urdu
+C00314,FB Area,Karachi,Urdu
+C00315,Gulistan-e-Johar,Karachi,Urdu
+C00316,FB Area,Karachi,Roman Urdu
+C00317,PECHS,Karachi,English
+C00318,PECHS,Karachi,English
+C00319,Malir,Karachi,English
+C00320,Gulistan-e-Johar,Karachi,English
+C00321,Korangi,Karachi,Urdu
+C00322,PECHS,Karachi,Roman Urdu
+C00323,Gulshan-e-Iqbal,Karachi,Urdu
+C00324,Lyari,Karachi,English
+C00325,DHA,Karachi,English
+C00326,Gulistan-e-Johar,Karachi,Urdu
+C00327,Gulistan-e-Johar,Karachi,Urdu
+C00328,Clifton,Karachi,Urdu
+C00329,North Nazimabad,Karachi,Roman Urdu
+C00330,North Nazimabad,Karachi,Roman Urdu
+C00331,Saddar,Karachi,English
+C00332,PECHS,Karachi,Roman Urdu
+C00333,Saddar,Karachi,English
+C00334,FB Area,Karachi,English
+C00335,FB Area,Karachi,Urdu
+C00336,Malir,Karachi,Roman Urdu
+C00337,Gulistan-e-Johar,Karachi,English
+C00338,Lyari,Karachi,Urdu
+C00339,North Nazimabad,Karachi,English
+C00340,Korangi,Karachi,Urdu
+C00341,PECHS,Karachi,English
+C00342,Saddar,Karachi,Roman Urdu
+C00343,PECHS,Karachi,English
+C00344,DHA,Karachi,English
+C00345,Saddar,Karachi,Urdu
+C00346,DHA,Karachi,Roman Urdu
+C00347,Nazimabad,Karachi,Urdu
+C00348,Lyari,Karachi,English
+C00349,Malir,Karachi,English
+C00350,Korangi,Karachi,Roman Urdu
+C00351,Clifton,Karachi,English
+C00352,Korangi,Karachi,Urdu
+C00353,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00354,Clifton,Karachi,Urdu
+C00355,North Nazimabad,Karachi,Roman Urdu
+C00356,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00357,Saddar,Karachi,English
+C00358,Malir,Karachi,Urdu
+C00359,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00360,PECHS,Karachi,English
+C00361,Gulshan-e-Iqbal,Karachi,English
+C00362,Malir,Karachi,English
+C00363,Saddar,Karachi,Urdu
+C00364,Malir,Karachi,Roman Urdu
+C00365,North Nazimabad,Karachi,English
+C00366,Lyari,Karachi,English
+C00367,Korangi,Karachi,Roman Urdu
+C00368,Gulistan-e-Johar,Karachi,Roman Urdu
+C00369,FB Area,Karachi,Urdu
+C00370,Malir,Karachi,Roman Urdu
+C00371,DHA,Karachi,Roman Urdu
+C00372,FB Area,Karachi,Roman Urdu
+C00373,Malir,Karachi,Urdu
+C00374,Lyari,Karachi,Roman Urdu
+C00375,Korangi,Karachi,English
+C00376,Lyari,Karachi,Urdu
+C00377,Lyari,Karachi,English
+C00378,Malir,Karachi,English
+C00379,Gulistan-e-Johar,Karachi,Urdu
+C00380,Nazimabad,Karachi,English
+C00381,Nazimabad,Karachi,Roman Urdu
+C00382,Lyari,Karachi,Roman Urdu
+C00383,Clifton,Karachi,Urdu
+C00384,DHA,Karachi,Roman Urdu
+C00385,Malir,Karachi,Urdu
+C00386,Saddar,Karachi,English
+C00387,Gulshan-e-Iqbal,Karachi,Urdu
+C00388,Korangi,Karachi,Roman Urdu
+C00389,PECHS,Karachi,Urdu
+C00390,Saddar,Karachi,Roman Urdu
+C00391,Malir,Karachi,Urdu
+C00392,Gulistan-e-Johar,Karachi,Roman Urdu
+C00393,PECHS,Karachi,Roman Urdu
+C00394,Gulshan-e-Iqbal,Karachi,English
+C00395,Gulshan-e-Iqbal,Karachi,English
+C00396,Clifton,Karachi,Urdu
+C00397,Malir,Karachi,English
+C00398,PECHS,Karachi,English
+C00399,PECHS,Karachi,Urdu
+C00400,Clifton,Karachi,Roman Urdu
+C00401,PECHS,Karachi,Roman Urdu
+C00402,DHA,Karachi,English
+C00403,Gulshan-e-Iqbal,Karachi,Urdu
+C00404,North Nazimabad,Karachi,Urdu
+C00405,Lyari,Karachi,Urdu
+C00406,PECHS,Karachi,Urdu
+C00407,Gulshan-e-Iqbal,Karachi,English
+C00408,Malir,Karachi,English
+C00409,Lyari,Karachi,Roman Urdu
+C00410,DHA,Karachi,Urdu
+C00411,Malir,Karachi,Roman Urdu
+C00412,FB Area,Karachi,English
+C00413,Clifton,Karachi,Roman Urdu
+C00414,DHA,Karachi,Roman Urdu
+C00415,DHA,Karachi,English
+C00416,Saddar,Karachi,English
+C00417,Korangi,Karachi,Roman Urdu
+C00418,Lyari,Karachi,Urdu
+C00419,Nazimabad,Karachi,English
+C00420,DHA,Karachi,English
+C00421,PECHS,Karachi,Urdu
+C00422,Clifton,Karachi,Urdu
+C00423,Malir,Karachi,Urdu
+C00424,Nazimabad,Karachi,Urdu
+C00425,Nazimabad,Karachi,Roman Urdu
+C00426,Nazimabad,Karachi,Roman Urdu
+C00427,DHA,Karachi,Urdu
+C00428,Gulshan-e-Iqbal,Karachi,English
+C00429,Korangi,Karachi,Urdu
+C00430,Korangi,Karachi,English
+C00431,Saddar,Karachi,English
+C00432,Saddar,Karachi,Urdu
+C00433,Gulshan-e-Iqbal,Karachi,English
+C00434,FB Area,Karachi,English
+C00435,Korangi,Karachi,English
+C00436,Lyari,Karachi,Urdu
+C00437,Clifton,Karachi,English
+C00438,Nazimabad,Karachi,Roman Urdu
+C00439,FB Area,Karachi,English
+C00440,Lyari,Karachi,Urdu
+C00441,PECHS,Karachi,Roman Urdu
+C00442,Malir,Karachi,English
+C00443,Lyari,Karachi,Roman Urdu
+C00444,Gulistan-e-Johar,Karachi,Urdu
+C00445,Gulistan-e-Johar,Karachi,English
+C00446,Nazimabad,Karachi,English
+C00447,Korangi,Karachi,Roman Urdu
+C00448,Korangi,Karachi,Urdu
+C00449,Saddar,Karachi,Urdu
+C00450,Korangi,Karachi,Urdu
+C00451,Gulistan-e-Johar,Karachi,English
+C00452,Lyari,Karachi,Urdu
+C00453,Saddar,Karachi,Urdu
+C00454,Lyari,Karachi,English
+C00455,Malir,Karachi,Urdu
+C00456,Lyari,Karachi,Urdu
+C00457,North Nazimabad,Karachi,Roman Urdu
+C00458,Malir,Karachi,Roman Urdu
+C00459,Korangi,Karachi,Urdu
+C00460,Gulshan-e-Iqbal,Karachi,Urdu
+C00461,Gulistan-e-Johar,Karachi,Roman Urdu
+C00462,Gulistan-e-Johar,Karachi,Roman Urdu
+C00463,Saddar,Karachi,Roman Urdu
+C00464,Korangi,Karachi,Roman Urdu
+C00465,Nazimabad,Karachi,Roman Urdu
+C00466,DHA,Karachi,Roman Urdu
+C00467,Lyari,Karachi,Urdu
+C00468,Clifton,Karachi,Urdu
+C00469,North Nazimabad,Karachi,Roman Urdu
+C00470,Clifton,Karachi,Urdu
+C00471,PECHS,Karachi,Urdu
+C00472,DHA,Karachi,Roman Urdu
+C00473,Lyari,Karachi,Urdu
+C00474,North Nazimabad,Karachi,English
+C00475,North Nazimabad,Karachi,Roman Urdu
+C00476,Saddar,Karachi,Urdu
+C00477,PECHS,Karachi,English
+C00478,Clifton,Karachi,Urdu
+C00479,DHA,Karachi,English
+C00480,Gulshan-e-Iqbal,Karachi,Urdu
+C00481,Gulshan-e-Iqbal,Karachi,Urdu
+C00482,Gulshan-e-Iqbal,Karachi,Urdu
+C00483,Gulshan-e-Iqbal,Karachi,English
+C00484,PECHS,Karachi,English
+C00485,Saddar,Karachi,English
+C00486,DHA,Karachi,English
+C00487,Korangi,Karachi,Urdu
+C00488,Clifton,Karachi,Urdu
+C00489,DHA,Karachi,English
+C00490,Nazimabad,Karachi,Roman Urdu
+C00491,Gulshan-e-Iqbal,Karachi,Urdu
+C00492,DHA,Karachi,Roman Urdu
+C00493,North Nazimabad,Karachi,Urdu
+C00494,Nazimabad,Karachi,Roman Urdu
+C00495,Saddar,Karachi,Urdu
+C00496,FB Area,Karachi,English
+C00497,PECHS,Karachi,English
+C00498,PECHS,Karachi,English
+C00499,Malir,Karachi,English
+C00500,Malir,Karachi,Roman Urdu
+C00501,Saddar,Karachi,Roman Urdu
+C00502,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00503,North Nazimabad,Karachi,Urdu
+C00504,Saddar,Karachi,Roman Urdu
+C00505,FB Area,Karachi,Urdu
+C00506,Lyari,Karachi,English
+C00507,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00508,Nazimabad,Karachi,English
+C00509,Gulistan-e-Johar,Karachi,Roman Urdu
+C00510,DHA,Karachi,Roman Urdu
+C00511,Nazimabad,Karachi,English
+C00512,Gulshan-e-Iqbal,Karachi,English
+C00513,FB Area,Karachi,Urdu
+C00514,North Nazimabad,Karachi,English
+C00515,Malir,Karachi,Urdu
+C00516,Lyari,Karachi,Urdu
+C00517,Nazimabad,Karachi,Urdu
+C00518,Gulistan-e-Johar,Karachi,Urdu
+C00519,Korangi,Karachi,Urdu
+C00520,FB Area,Karachi,Roman Urdu
+C00521,Korangi,Karachi,Urdu
+C00522,Saddar,Karachi,Urdu
+C00523,Lyari,Karachi,Roman Urdu
+C00524,Clifton,Karachi,Urdu
+C00525,FB Area,Karachi,Roman Urdu
+C00526,North Nazimabad,Karachi,Urdu
+C00527,Clifton,Karachi,Roman Urdu
+C00528,Nazimabad,Karachi,Urdu
+C00529,Clifton,Karachi,Roman Urdu
+C00530,PECHS,Karachi,Urdu
+C00531,Korangi,Karachi,English
+C00532,PECHS,Karachi,English
+C00533,Clifton,Karachi,Urdu
+C00534,Malir,Karachi,Urdu
+C00535,Gulistan-e-Johar,Karachi,English
+C00536,Gulshan-e-Iqbal,Karachi,Urdu
+C00537,Lyari,Karachi,English
+C00538,Gulistan-e-Johar,Karachi,Roman Urdu
+C00539,Gulshan-e-Iqbal,Karachi,English
+C00540,Saddar,Karachi,Urdu
+C00541,DHA,Karachi,Urdu
+C00542,PECHS,Karachi,Roman Urdu
+C00543,Saddar,Karachi,Urdu
+C00544,Korangi,Karachi,English
+C00545,Nazimabad,Karachi,Urdu
+C00546,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00547,FB Area,Karachi,English
+C00548,PECHS,Karachi,Urdu
+C00549,Gulshan-e-Iqbal,Karachi,Urdu
+C00550,Korangi,Karachi,English
+C00551,FB Area,Karachi,Roman Urdu
+C00552,Saddar,Karachi,Roman Urdu
+C00553,Korangi,Karachi,Roman Urdu
+C00554,Saddar,Karachi,Urdu
+C00555,Lyari,Karachi,Roman Urdu
+C00556,DHA,Karachi,English
+C00557,DHA,Karachi,English
+C00558,North Nazimabad,Karachi,Roman Urdu
+C00559,Malir,Karachi,English
+C00560,Korangi,Karachi,Roman Urdu
+C00561,PECHS,Karachi,English
+C00562,Lyari,Karachi,English
+C00563,DHA,Karachi,English
+C00564,Nazimabad,Karachi,English
+C00565,Clifton,Karachi,Roman Urdu
+C00566,Saddar,Karachi,Urdu
+C00567,North Nazimabad,Karachi,Urdu
+C00568,Lyari,Karachi,Urdu
+C00569,Korangi,Karachi,Roman Urdu
+C00570,Lyari,Karachi,English
+C00571,Clifton,Karachi,English
+C00572,North Nazimabad,Karachi,Urdu
+C00573,Gulistan-e-Johar,Karachi,English
+C00574,Malir,Karachi,English
+C00575,PECHS,Karachi,English
+C00576,PECHS,Karachi,Urdu
+C00577,Clifton,Karachi,English
+C00578,Clifton,Karachi,English
+C00579,FB Area,Karachi,Roman Urdu
+C00580,Saddar,Karachi,Roman Urdu
+C00581,Gulshan-e-Iqbal,Karachi,Urdu
+C00582,North Nazimabad,Karachi,Roman Urdu
+C00583,FB Area,Karachi,English
+C00584,Lyari,Karachi,Urdu
+C00585,PECHS,Karachi,English
+C00586,Lyari,Karachi,English
+C00587,Korangi,Karachi,Roman Urdu
+C00588,DHA,Karachi,Urdu
+C00589,North Nazimabad,Karachi,English
+C00590,Nazimabad,Karachi,English
+C00591,Malir,Karachi,English
+C00592,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00593,Clifton,Karachi,Roman Urdu
+C00594,North Nazimabad,Karachi,English
+C00595,PECHS,Karachi,Urdu
+C00596,Gulshan-e-Iqbal,Karachi,English
+C00597,FB Area,Karachi,English
+C00598,Gulshan-e-Iqbal,Karachi,Urdu
+C00599,Saddar,Karachi,Urdu
+C00600,FB Area,Karachi,Urdu
+C00601,DHA,Karachi,Urdu
+C00602,Clifton,Karachi,Roman Urdu
+C00603,Lyari,Karachi,English
+C00604,PECHS,Karachi,Roman Urdu
+C00605,PECHS,Karachi,Urdu
+C00606,North Nazimabad,Karachi,Urdu
+C00607,Malir,Karachi,Urdu
+C00608,Gulistan-e-Johar,Karachi,English
+C00609,Gulistan-e-Johar,Karachi,Urdu
+C00610,Clifton,Karachi,Roman Urdu
+C00611,Korangi,Karachi,Roman Urdu
+C00612,Gulistan-e-Johar,Karachi,Roman Urdu
+C00613,North Nazimabad,Karachi,English
+C00614,Clifton,Karachi,Roman Urdu
+C00615,Malir,Karachi,Urdu
+C00616,Clifton,Karachi,Urdu
+C00617,PECHS,Karachi,English
+C00618,Nazimabad,Karachi,Roman Urdu
+C00619,Malir,Karachi,Urdu
+C00620,DHA,Karachi,English
+C00621,Lyari,Karachi,Roman Urdu
+C00622,DHA,Karachi,English
+C00623,Gulistan-e-Johar,Karachi,Urdu
+C00624,Gulshan-e-Iqbal,Karachi,Urdu
+C00625,Korangi,Karachi,English
+C00626,Gulshan-e-Iqbal,Karachi,English
+C00627,Gulistan-e-Johar,Karachi,English
+C00628,Clifton,Karachi,English
+C00629,Nazimabad,Karachi,English
+C00630,Gulshan-e-Iqbal,Karachi,English
+C00631,Malir,Karachi,Urdu
+C00632,Gulshan-e-Iqbal,Karachi,Urdu
+C00633,Malir,Karachi,English
+C00634,Nazimabad,Karachi,Urdu
+C00635,Korangi,Karachi,Urdu
+C00636,Clifton,Karachi,Urdu
+C00637,Gulistan-e-Johar,Karachi,Urdu
+C00638,Gulistan-e-Johar,Karachi,Roman Urdu
+C00639,PECHS,Karachi,Urdu
+C00640,Clifton,Karachi,Roman Urdu
+C00641,North Nazimabad,Karachi,Roman Urdu
+C00642,Clifton,Karachi,Urdu
+C00643,Malir,Karachi,English
+C00644,FB Area,Karachi,Urdu
+C00645,North Nazimabad,Karachi,English
+C00646,Lyari,Karachi,Urdu
+C00647,FB Area,Karachi,Roman Urdu
+C00648,Malir,Karachi,English
+C00649,North Nazimabad,Karachi,English
+C00650,Nazimabad,Karachi,English
+C00651,Gulshan-e-Iqbal,Karachi,English
+C00652,Clifton,Karachi,Roman Urdu
+C00653,Saddar,Karachi,English
+C00654,Lyari,Karachi,English
+C00655,Clifton,Karachi,Urdu
+C00656,Nazimabad,Karachi,English
+C00657,Gulistan-e-Johar,Karachi,English
+C00658,Malir,Karachi,English
+C00659,Gulistan-e-Johar,Karachi,Roman Urdu
+C00660,Lyari,Karachi,English
+C00661,Saddar,Karachi,English
+C00662,North Nazimabad,Karachi,English
+C00663,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00664,PECHS,Karachi,Roman Urdu
+C00665,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00666,Lyari,Karachi,Roman Urdu
+C00667,Saddar,Karachi,Urdu
+C00668,FB Area,Karachi,Roman Urdu
+C00669,Nazimabad,Karachi,Urdu
+C00670,Korangi,Karachi,Roman Urdu
+C00671,FB Area,Karachi,Urdu
+C00672,Gulshan-e-Iqbal,Karachi,English
+C00673,DHA,Karachi,Urdu
+C00674,Malir,Karachi,English
+C00675,Gulshan-e-Iqbal,Karachi,Urdu
+C00676,Lyari,Karachi,English
+C00677,Gulistan-e-Johar,Karachi,English
+C00678,Gulistan-e-Johar,Karachi,Urdu
+C00679,Gulshan-e-Iqbal,Karachi,Urdu
+C00680,Nazimabad,Karachi,Roman Urdu
+C00681,Korangi,Karachi,Roman Urdu
+C00682,Korangi,Karachi,Urdu
+C00683,FB Area,Karachi,Urdu
+C00684,Lyari,Karachi,English
+C00685,North Nazimabad,Karachi,English
+C00686,Malir,Karachi,Roman Urdu
+C00687,FB Area,Karachi,Urdu
+C00688,Lyari,Karachi,English
+C00689,Malir,Karachi,Urdu
+C00690,FB Area,Karachi,Urdu
+C00691,Gulistan-e-Johar,Karachi,Urdu
+C00692,Lyari,Karachi,Urdu
+C00693,DHA,Karachi,English
+C00694,Saddar,Karachi,Urdu
+C00695,Lyari,Karachi,Urdu
+C00696,North Nazimabad,Karachi,Urdu
+C00697,Korangi,Karachi,Roman Urdu
+C00698,Clifton,Karachi,English
+C00699,Malir,Karachi,Urdu
+C00700,Clifton,Karachi,Urdu
+C00701,Gulistan-e-Johar,Karachi,English
+C00702,FB Area,Karachi,Roman Urdu
+C00703,Korangi,Karachi,Urdu
+C00704,PECHS,Karachi,Urdu
+C00705,Lyari,Karachi,Roman Urdu
+C00706,FB Area,Karachi,Roman Urdu
+C00707,Malir,Karachi,Roman Urdu
+C00708,Korangi,Karachi,Urdu
+C00709,Clifton,Karachi,Urdu
+C00710,Gulistan-e-Johar,Karachi,Roman Urdu
+C00711,PECHS,Karachi,Urdu
+C00712,FB Area,Karachi,Urdu
+C00713,Lyari,Karachi,English
+C00714,North Nazimabad,Karachi,English
+C00715,Gulshan-e-Iqbal,Karachi,English
+C00716,Korangi,Karachi,English
+C00717,Nazimabad,Karachi,Urdu
+C00718,Korangi,Karachi,Urdu
+C00719,PECHS,Karachi,Urdu
+C00720,Gulistan-e-Johar,Karachi,English
+C00721,Gulistan-e-Johar,Karachi,English
+C00722,Korangi,Karachi,Urdu
+C00723,Saddar,Karachi,Urdu
+C00724,Malir,Karachi,Roman Urdu
+C00725,Malir,Karachi,English
+C00726,Clifton,Karachi,English
+C00727,Saddar,Karachi,English
+C00728,Gulistan-e-Johar,Karachi,English
+C00729,Nazimabad,Karachi,Urdu
+C00730,Lyari,Karachi,English
+C00731,Lyari,Karachi,English
+C00732,Gulistan-e-Johar,Karachi,English
+C00733,Gulistan-e-Johar,Karachi,Urdu
+C00734,Lyari,Karachi,English
+C00735,DHA,Karachi,Roman Urdu
+C00736,Korangi,Karachi,English
+C00737,FB Area,Karachi,Roman Urdu
+C00738,Saddar,Karachi,Roman Urdu
+C00739,PECHS,Karachi,Roman Urdu
+C00740,Clifton,Karachi,Urdu
+C00741,FB Area,Karachi,Urdu
+C00742,North Nazimabad,Karachi,Urdu
+C00743,North Nazimabad,Karachi,Urdu
+C00744,North Nazimabad,Karachi,English
+C00745,Gulistan-e-Johar,Karachi,Roman Urdu
+C00746,Gulistan-e-Johar,Karachi,Roman Urdu
+C00747,Gulshan-e-Iqbal,Karachi,Urdu
+C00748,PECHS,Karachi,Urdu
+C00749,Korangi,Karachi,Urdu
+C00750,Gulistan-e-Johar,Karachi,English
+C00751,Nazimabad,Karachi,Roman Urdu
+C00752,Korangi,Karachi,Roman Urdu
+C00753,Nazimabad,Karachi,Urdu
+C00754,PECHS,Karachi,Urdu
+C00755,Malir,Karachi,Urdu
+C00756,Lyari,Karachi,Roman Urdu
+C00757,Saddar,Karachi,English
+C00758,Nazimabad,Karachi,English
+C00759,PECHS,Karachi,English
+C00760,Lyari,Karachi,Urdu
+C00761,Gulshan-e-Iqbal,Karachi,Urdu
+C00762,Nazimabad,Karachi,Urdu
+C00763,Clifton,Karachi,Roman Urdu
+C00764,Clifton,Karachi,Urdu
+C00765,Gulshan-e-Iqbal,Karachi,English
+C00766,Korangi,Karachi,Roman Urdu
+C00767,Clifton,Karachi,English
+C00768,Nazimabad,Karachi,English
+C00769,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00770,Lyari,Karachi,Roman Urdu
+C00771,Nazimabad,Karachi,Urdu
+C00772,DHA,Karachi,Roman Urdu
+C00773,Saddar,Karachi,Urdu
+C00774,Gulshan-e-Iqbal,Karachi,Urdu
+C00775,Gulistan-e-Johar,Karachi,English
+C00776,DHA,Karachi,Roman Urdu
+C00777,FB Area,Karachi,Urdu
+C00778,Clifton,Karachi,Roman Urdu
+C00779,Korangi,Karachi,English
+C00780,North Nazimabad,Karachi,English
+C00781,FB Area,Karachi,Urdu
+C00782,Clifton,Karachi,Roman Urdu
+C00783,Saddar,Karachi,English
+C00784,Saddar,Karachi,Urdu
+C00785,Nazimabad,Karachi,Urdu
+C00786,Saddar,Karachi,English
+C00787,Malir,Karachi,English
+C00788,Saddar,Karachi,English
+C00789,Korangi,Karachi,English
+C00790,Clifton,Karachi,English
+C00791,Clifton,Karachi,Roman Urdu
+C00792,Malir,Karachi,English
+C00793,Saddar,Karachi,Urdu
+C00794,FB Area,Karachi,English
+C00795,Nazimabad,Karachi,Roman Urdu
+C00796,Saddar,Karachi,Urdu
+C00797,Korangi,Karachi,English
+C00798,FB Area,Karachi,English
+C00799,Malir,Karachi,Urdu
+C00800,Clifton,Karachi,English
+C00801,Saddar,Karachi,English
+C00802,Lyari,Karachi,English
+C00803,Lyari,Karachi,Urdu
+C00804,Lyari,Karachi,English
+C00805,North Nazimabad,Karachi,English
+C00806,North Nazimabad,Karachi,English
+C00807,Gulistan-e-Johar,Karachi,Urdu
+C00808,Clifton,Karachi,Urdu
+C00809,Nazimabad,Karachi,Roman Urdu
+C00810,FB Area,Karachi,Urdu
+C00811,PECHS,Karachi,Urdu
+C00812,PECHS,Karachi,Roman Urdu
+C00813,Clifton,Karachi,Roman Urdu
+C00814,Saddar,Karachi,Urdu
+C00815,Saddar,Karachi,Roman Urdu
+C00816,Clifton,Karachi,Roman Urdu
+C00817,North Nazimabad,Karachi,Urdu
+C00818,FB Area,Karachi,English
+C00819,Korangi,Karachi,Roman Urdu
+C00820,North Nazimabad,Karachi,English
+C00821,DHA,Karachi,Urdu
+C00822,Korangi,Karachi,Urdu
+C00823,Saddar,Karachi,Urdu
+C00824,Gulshan-e-Iqbal,Karachi,Urdu
+C00825,Nazimabad,Karachi,English
+C00826,Nazimabad,Karachi,English
+C00827,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00828,Clifton,Karachi,Urdu
+C00829,Saddar,Karachi,Roman Urdu
+C00830,PECHS,Karachi,Urdu
+C00831,Gulistan-e-Johar,Karachi,Roman Urdu
+C00832,Korangi,Karachi,English
+C00833,FB Area,Karachi,Roman Urdu
+C00834,Saddar,Karachi,English
+C00835,Clifton,Karachi,English
+C00836,FB Area,Karachi,Roman Urdu
+C00837,Lyari,Karachi,Roman Urdu
+C00838,Korangi,Karachi,Urdu
+C00839,FB Area,Karachi,English
+C00840,Clifton,Karachi,Urdu
+C00841,FB Area,Karachi,Roman Urdu
+C00842,PECHS,Karachi,Urdu
+C00843,Nazimabad,Karachi,Urdu
+C00844,Gulistan-e-Johar,Karachi,Roman Urdu
+C00845,Korangi,Karachi,Roman Urdu
+C00846,Gulshan-e-Iqbal,Karachi,English
+C00847,DHA,Karachi,Roman Urdu
+C00848,PECHS,Karachi,Roman Urdu
+C00849,FB Area,Karachi,English
+C00850,Clifton,Karachi,Roman Urdu
+C00851,DHA,Karachi,English
+C00852,Gulistan-e-Johar,Karachi,English
+C00853,DHA,Karachi,Roman Urdu
+C00854,Clifton,Karachi,Roman Urdu
+C00855,DHA,Karachi,English
+C00856,PECHS,Karachi,Roman Urdu
+C00857,Nazimabad,Karachi,English
+C00858,Clifton,Karachi,English
+C00859,Saddar,Karachi,Roman Urdu
+C00860,Gulistan-e-Johar,Karachi,Urdu
+C00861,Korangi,Karachi,Roman Urdu
+C00862,Lyari,Karachi,Urdu
+C00863,Nazimabad,Karachi,Urdu
+C00864,Gulshan-e-Iqbal,Karachi,Urdu
+C00865,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00866,Clifton,Karachi,Roman Urdu
+C00867,DHA,Karachi,Urdu
+C00868,North Nazimabad,Karachi,Urdu
+C00869,Korangi,Karachi,Roman Urdu
+C00870,FB Area,Karachi,Urdu
+C00871,Saddar,Karachi,Urdu
+C00872,PECHS,Karachi,Roman Urdu
+C00873,Saddar,Karachi,English
+C00874,North Nazimabad,Karachi,English
+C00875,DHA,Karachi,Urdu
+C00876,Nazimabad,Karachi,Urdu
+C00877,Gulistan-e-Johar,Karachi,Roman Urdu
+C00878,PECHS,Karachi,Urdu
+C00879,North Nazimabad,Karachi,Urdu
+C00880,Gulistan-e-Johar,Karachi,English
+C00881,DHA,Karachi,Roman Urdu
+C00882,DHA,Karachi,Urdu
+C00883,North Nazimabad,Karachi,English
+C00884,Saddar,Karachi,Roman Urdu
+C00885,Gulistan-e-Johar,Karachi,English
+C00886,Gulshan-e-Iqbal,Karachi,Urdu
+C00887,Clifton,Karachi,English
+C00888,North Nazimabad,Karachi,Urdu
+C00889,North Nazimabad,Karachi,Urdu
+C00890,Lyari,Karachi,English
+C00891,Clifton,Karachi,English
+C00892,FB Area,Karachi,Urdu
+C00893,Clifton,Karachi,Urdu
+C00894,Lyari,Karachi,English
+C00895,Nazimabad,Karachi,Urdu
+C00896,DHA,Karachi,Roman Urdu
+C00897,North Nazimabad,Karachi,Urdu
+C00898,North Nazimabad,Karachi,Urdu
+C00899,North Nazimabad,Karachi,Roman Urdu
+C00900,DHA,Karachi,Roman Urdu
+C00901,Korangi,Karachi,Roman Urdu
+C00902,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00903,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00904,Malir,Karachi,Roman Urdu
+C00905,Korangi,Karachi,English
+C00906,Gulshan-e-Iqbal,Karachi,Urdu
+C00907,FB Area,Karachi,Urdu
+C00908,North Nazimabad,Karachi,English
+C00909,Malir,Karachi,Roman Urdu
+C00910,DHA,Karachi,English
+C00911,North Nazimabad,Karachi,Roman Urdu
+C00912,Korangi,Karachi,English
+C00913,Gulistan-e-Johar,Karachi,Roman Urdu
+C00914,North Nazimabad,Karachi,Roman Urdu
+C00915,Korangi,Karachi,English
+C00916,Korangi,Karachi,English
+C00917,Malir,Karachi,Urdu
+C00918,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00919,Korangi,Karachi,Roman Urdu
+C00920,Gulshan-e-Iqbal,Karachi,English
+C00921,DHA,Karachi,Roman Urdu
+C00922,DHA,Karachi,Urdu
+C00923,Malir,Karachi,Roman Urdu
+C00924,PECHS,Karachi,Urdu
+C00925,Malir,Karachi,Urdu
+C00926,Lyari,Karachi,Urdu
+C00927,FB Area,Karachi,English
+C00928,Clifton,Karachi,English
+C00929,Clifton,Karachi,English
+C00930,Lyari,Karachi,Urdu
+C00931,FB Area,Karachi,English
+C00932,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00933,Malir,Karachi,Urdu
+C00934,Korangi,Karachi,Roman Urdu
+C00935,FB Area,Karachi,English
+C00936,Saddar,Karachi,English
+C00937,PECHS,Karachi,Roman Urdu
+C00938,North Nazimabad,Karachi,Roman Urdu
+C00939,PECHS,Karachi,English
+C00940,North Nazimabad,Karachi,Roman Urdu
+C00941,PECHS,Karachi,Roman Urdu
+C00942,Lyari,Karachi,Urdu
+C00943,Korangi,Karachi,Urdu
+C00944,Korangi,Karachi,English
+C00945,Gulshan-e-Iqbal,Karachi,English
+C00946,Clifton,Karachi,Roman Urdu
+C00947,Korangi,Karachi,Roman Urdu
+C00948,Malir,Karachi,Urdu
+C00949,Lyari,Karachi,Roman Urdu
+C00950,Gulshan-e-Iqbal,Karachi,Urdu
+C00951,Korangi,Karachi,Roman Urdu
+C00952,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C00953,Clifton,Karachi,English
+C00954,Korangi,Karachi,Urdu
+C00955,Malir,Karachi,Urdu
+C00956,DHA,Karachi,Roman Urdu
+C00957,Malir,Karachi,Urdu
+C00958,FB Area,Karachi,Urdu
+C00959,Lyari,Karachi,English
+C00960,PECHS,Karachi,English
+C00961,Clifton,Karachi,Urdu
+C00962,Gulistan-e-Johar,Karachi,Roman Urdu
+C00963,Korangi,Karachi,Urdu
+C00964,North Nazimabad,Karachi,Urdu
+C00965,North Nazimabad,Karachi,Urdu
+C00966,Saddar,Karachi,Roman Urdu
+C00967,Nazimabad,Karachi,Roman Urdu
+C00968,Korangi,Karachi,Roman Urdu
+C00969,Clifton,Karachi,Roman Urdu
+C00970,Lyari,Karachi,Urdu
+C00971,Korangi,Karachi,English
+C00972,North Nazimabad,Karachi,Urdu
+C00973,Malir,Karachi,Urdu
+C00974,Clifton,Karachi,English
+C00975,North Nazimabad,Karachi,English
+C00976,Gulshan-e-Iqbal,Karachi,Urdu
+C00977,Korangi,Karachi,English
+C00978,PECHS,Karachi,Roman Urdu
+C00979,Malir,Karachi,English
+C00980,Gulshan-e-Iqbal,Karachi,English
+C00981,FB Area,Karachi,Urdu
+C00982,Malir,Karachi,Roman Urdu
+C00983,Gulshan-e-Iqbal,Karachi,English
+C00984,DHA,Karachi,Urdu
+C00985,Gulistan-e-Johar,Karachi,English
+C00986,DHA,Karachi,English
+C00987,FB Area,Karachi,Urdu
+C00988,Nazimabad,Karachi,Urdu
+C00989,FB Area,Karachi,English
+C00990,FB Area,Karachi,Urdu
+C00991,DHA,Karachi,English
+C00992,North Nazimabad,Karachi,Urdu
+C00993,North Nazimabad,Karachi,English
+C00994,PECHS,Karachi,English
+C00995,Malir,Karachi,English
+C00996,PECHS,Karachi,Urdu
+C00997,North Nazimabad,Karachi,Roman Urdu
+C00998,Korangi,Karachi,Urdu
+C00999,FB Area,Karachi,Roman Urdu
+C01000,Lyari,Karachi,Roman Urdu
+C01001,Korangi,Karachi,Roman Urdu
+C01002,PECHS,Karachi,English
+C01003,FB Area,Karachi,Urdu
+C01004,PECHS,Karachi,Roman Urdu
+C01005,Saddar,Karachi,Roman Urdu
+C01006,Clifton,Karachi,Urdu
+C01007,FB Area,Karachi,Urdu
+C01008,Malir,Karachi,Roman Urdu
+C01009,Gulistan-e-Johar,Karachi,Roman Urdu
+C01010,Saddar,Karachi,Roman Urdu
+C01011,North Nazimabad,Karachi,Urdu
+C01012,Korangi,Karachi,Urdu
+C01013,Saddar,Karachi,Roman Urdu
+C01014,Korangi,Karachi,Roman Urdu
+C01015,FB Area,Karachi,English
+C01016,DHA,Karachi,Roman Urdu
+C01017,Gulshan-e-Iqbal,Karachi,Urdu
+C01018,Nazimabad,Karachi,English
+C01019,FB Area,Karachi,Roman Urdu
+C01020,Nazimabad,Karachi,English
+C01021,Gulistan-e-Johar,Karachi,English
+C01022,Korangi,Karachi,Urdu
+C01023,Malir,Karachi,Roman Urdu
+C01024,North Nazimabad,Karachi,Urdu
+C01025,Nazimabad,Karachi,Roman Urdu
+C01026,Saddar,Karachi,Roman Urdu
+C01027,FB Area,Karachi,Roman Urdu
+C01028,DHA,Karachi,English
+C01029,Korangi,Karachi,English
+C01030,Malir,Karachi,Roman Urdu
+C01031,DHA,Karachi,Roman Urdu
+C01032,Gulistan-e-Johar,Karachi,Urdu
+C01033,North Nazimabad,Karachi,Urdu
+C01034,Nazimabad,Karachi,Roman Urdu
+C01035,Gulistan-e-Johar,Karachi,Urdu
+C01036,Gulshan-e-Iqbal,Karachi,Urdu
+C01037,Clifton,Karachi,Urdu
+C01038,FB Area,Karachi,English
+C01039,Lyari,Karachi,Urdu
+C01040,PECHS,Karachi,Urdu
+C01041,Gulistan-e-Johar,Karachi,English
+C01042,DHA,Karachi,Urdu
+C01043,Gulshan-e-Iqbal,Karachi,Urdu
+C01044,North Nazimabad,Karachi,English
+C01045,DHA,Karachi,Roman Urdu
+C01046,PECHS,Karachi,English
+C01047,DHA,Karachi,English
+C01048,Korangi,Karachi,Roman Urdu
+C01049,DHA,Karachi,Urdu
+C01050,FB Area,Karachi,English
+C01051,Korangi,Karachi,Roman Urdu
+C01052,DHA,Karachi,Roman Urdu
+C01053,Gulistan-e-Johar,Karachi,Urdu
+C01054,Malir,Karachi,English
+C01055,Nazimabad,Karachi,English
+C01056,PECHS,Karachi,English
+C01057,FB Area,Karachi,Urdu
+C01058,Lyari,Karachi,English
+C01059,Gulistan-e-Johar,Karachi,English
+C01060,FB Area,Karachi,English
+C01061,Saddar,Karachi,Urdu
+C01062,Lyari,Karachi,English
+C01063,Gulistan-e-Johar,Karachi,Urdu
+C01064,Malir,Karachi,English
+C01065,Malir,Karachi,Urdu
+C01066,Saddar,Karachi,English
+C01067,DHA,Karachi,Roman Urdu
+C01068,Korangi,Karachi,Roman Urdu
+C01069,North Nazimabad,Karachi,Roman Urdu
+C01070,Nazimabad,Karachi,Urdu
+C01071,Lyari,Karachi,Roman Urdu
+C01072,Lyari,Karachi,English
+C01073,Saddar,Karachi,Urdu
+C01074,Korangi,Karachi,English
+C01075,Saddar,Karachi,English
+C01076,North Nazimabad,Karachi,Roman Urdu
+C01077,Gulistan-e-Johar,Karachi,English
+C01078,Nazimabad,Karachi,English
+C01079,PECHS,Karachi,Roman Urdu
+C01080,PECHS,Karachi,Roman Urdu
+C01081,Clifton,Karachi,Roman Urdu
+C01082,PECHS,Karachi,Roman Urdu
+C01083,FB Area,Karachi,Urdu
+C01084,Gulshan-e-Iqbal,Karachi,English
+C01085,Malir,Karachi,Urdu
+C01086,Korangi,Karachi,Urdu
+C01087,Gulistan-e-Johar,Karachi,Urdu
+C01088,Korangi,Karachi,Urdu
+C01089,Gulistan-e-Johar,Karachi,Urdu
+C01090,Malir,Karachi,English
+C01091,PECHS,Karachi,Roman Urdu
+C01092,Saddar,Karachi,Urdu
+C01093,PECHS,Karachi,English
+C01094,Korangi,Karachi,Roman Urdu
+C01095,Lyari,Karachi,English
+C01096,FB Area,Karachi,English
+C01097,Korangi,Karachi,Urdu
+C01098,Gulistan-e-Johar,Karachi,English
+C01099,Clifton,Karachi,Roman Urdu
+C01100,Malir,Karachi,Urdu
+C01101,North Nazimabad,Karachi,Roman Urdu
+C01102,FB Area,Karachi,Urdu
+C01103,PECHS,Karachi,Roman Urdu
+C01104,Saddar,Karachi,Roman Urdu
+C01105,Gulistan-e-Johar,Karachi,English
+C01106,FB Area,Karachi,Urdu
+C01107,Malir,Karachi,Urdu
+C01108,Nazimabad,Karachi,English
+C01109,Malir,Karachi,Urdu
+C01110,Gulistan-e-Johar,Karachi,Urdu
+C01111,Korangi,Karachi,English
+C01112,Nazimabad,Karachi,English
+C01113,Nazimabad,Karachi,Urdu
+C01114,North Nazimabad,Karachi,Roman Urdu
+C01115,Lyari,Karachi,Roman Urdu
+C01116,FB Area,Karachi,Roman Urdu
+C01117,FB Area,Karachi,Urdu
+C01118,Korangi,Karachi,Roman Urdu
+C01119,North Nazimabad,Karachi,Urdu
+C01120,FB Area,Karachi,Urdu
+C01121,FB Area,Karachi,Urdu
+C01122,Gulistan-e-Johar,Karachi,English
+C01123,Lyari,Karachi,Urdu
+C01124,Malir,Karachi,Roman Urdu
+C01125,Korangi,Karachi,English
+C01126,Clifton,Karachi,Urdu
+C01127,North Nazimabad,Karachi,English
+C01128,Malir,Karachi,Urdu
+C01129,Saddar,Karachi,Roman Urdu
+C01130,DHA,Karachi,Urdu
+C01131,FB Area,Karachi,Urdu
+C01132,PECHS,Karachi,Roman Urdu
+C01133,FB Area,Karachi,Urdu
+C01134,Korangi,Karachi,Roman Urdu
+C01135,Nazimabad,Karachi,English
+C01136,PECHS,Karachi,English
+C01137,Nazimabad,Karachi,Urdu
+C01138,Korangi,Karachi,English
+C01139,DHA,Karachi,Urdu
+C01140,Malir,Karachi,English
+C01141,Gulistan-e-Johar,Karachi,English
+C01142,DHA,Karachi,Urdu
+C01143,Korangi,Karachi,Urdu
+C01144,PECHS,Karachi,English
+C01145,Gulistan-e-Johar,Karachi,English
+C01146,DHA,Karachi,English
+C01147,Lyari,Karachi,English
+C01148,Clifton,Karachi,English
+C01149,Gulshan-e-Iqbal,Karachi,Roman Urdu
+C01150,FB Area,Karachi,Urdu
+C01151,DHA,Karachi,Urdu
+C01152,Gulshan-e-Iqbal,Karachi,Urdu
+C01153,Clifton,Karachi,Urdu
+C01154,Malir,Karachi,Roman Urdu
+C01155,DHA,Karachi,Roman Urdu
+C01156,Clifton,Karachi,Urdu
+C01157,Lyari,Karachi,English
+C01158,Clifton,Karachi,Roman Urdu
+C01159,FB Area,Karachi,Roman Urdu
+C01160,Korangi,Karachi,Urdu
+C01161,North Nazimabad,Karachi,Roman Urdu
+C01162,PECHS,Karachi,Roman Urdu
+C01163,DHA,Karachi,English
+C01164,Korangi,Karachi,Roman Urdu
+C01165,PECHS,Karachi,Urdu
+C01166,Nazimabad,Karachi,Roman Urdu
+C01167,Clifton,Karachi,English
+C01168,Korangi,Karachi,Roman Urdu
+C01169,Malir,Karachi,Urdu
+C01170,FB Area,Karachi,Roman Urdu
+C01171,Gulshan-e-Iqbal,Karachi,Urdu
+C01172,Gulistan-e-Johar,Karachi,English
+C01173,Lyari,Karachi,English
+C01174,Nazimabad,Karachi,English
+C01175,North Nazimabad,Karachi,English
+C01176,North Nazimabad,Karachi,English
+C01177,Malir,Karachi,English
+C01178,DHA,Karachi,English
+C01179,FB Area,Karachi,Urdu
+C01180,DHA,Karachi,Roman Urdu
+C01181,FB Area,Karachi,English
+C01182,Nazimabad,Karachi,Roman Urdu
+C01183,Saddar,Karachi,Urdu
+C01184,Gulistan-e-Johar,Karachi,Roman Urdu
+C01185,DHA,Karachi,Roman Urdu
+C01186,Gulshan-e-Iqbal,Karachi,Urdu
+C01187,PECHS,Karachi,Roman Urdu
+C01188,PECHS,Karachi,English
+C01189,FB Area,Karachi,Urdu
+C01190,PECHS,Karachi,Urdu
+C01191,Malir,Karachi,Urdu
+C01192,North Nazimabad,Karachi,English
+C01193,Saddar,Karachi,Urdu
+C01194,Gulistan-e-Johar,Karachi,English
+C01195,PECHS,Karachi,Roman Urdu
+C01196,DHA,Karachi,English
+C01197,Saddar,Karachi,Roman Urdu
+C01198,Gulistan-e-Johar,Karachi,Roman Urdu
+C01199,Nazimabad,Karachi,English
+C01200,Korangi,Karachi,Urdu
