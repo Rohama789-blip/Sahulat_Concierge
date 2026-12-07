@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f9d58">
+<meta name="description" content="The orchestrator and three specialist agents, their tools and the architecture.">
+<title>Agents · Sahulat Concierge</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/landing.css">
+<script>
+  /* progressive enhancement flags: animations only hide content when JS is running */
+  (function(){var d=document.documentElement;d.classList.add('js');
+  try{if(sessionStorage.getItem('sahulat.splash')||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('nosplash');else sessionStorage.setItem('sahulat.splash','1')}catch(e){d.classList.add('nosplash')}})();
+</script>
+</head>
+<body data-page="agents" data-pub="1">
+<div class="orbs" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+
+<main id="page">
+  <section class="p-hero"><span class="eyebrow">Multi-agent AI</span><h1>Meet the <em>agents</em></h1><p class="lead">An orchestrator with three specialists. Agents act only through tools, so every action can be traced and guarded.</p></section>
+  <section class="sec tight"><div class="cards4">
+    <div class="ag"><span class="av n">SC</span><h3>Orchestrator</h3><p>Safety checks, language and intent, confirmation state, and handoffs between agents.</p><div class="tools"><code>safety_gate</code><code>nlu</code><code>route</code><code>handoff</code></div></div>
+    <div class="ag"><span class="av g">HS</span><h3>Home Services</h3><p>Searches providers, checks availability, creates and cancels bookings.</p><div class="tools"><code>provider_search</code><code>check_availability</code><code>create_booking</code><code>cancel_booking</code></div></div>
+    <div class="ag"><span class="av b">HA</span><h3>Health Visits</h3><p>Books doctors and dentists, and escalates urgent medical messages to humans.</p><div class="tools"><code>provider_search</code><code>check_availability</code><code>create_booking</code><code>create_handoff</code></div></div>
+    <div class="ag"><span class="av v">PS</span><h3>Policy &amp; Support</h3><p>Answers from the policy FAQ, handles refunds, wallet payments and complaints.</p><div class="tools"><code>retrieve_policy</code><code>wallet_charge</code><code>list_bookings</code><code>create_handoff</code></div></div>
+  </div></section>
+  <section class="sec alt"><div class="sec-h"><span class="eyebrow">Architecture</span><h2>How the pieces fit together</h2><p>UI, safety gate, language understanding, orchestrator, agents, tools and SQLite storage.</p></div><div class="archcard"><img src="assets/architecture.png" alt="Architecture diagram: UI, safety gate, NLU, orchestrator, agents, tools, SQLite storage" loading="lazy"></div></section>
+  <section class="final reveal">
+    <h2>Watch the agents work</h2>
+    <p>Every handoff and tool call is recorded in a live trace.</p>
+    <div class="cta-row center">
+      <a class="btn lg light" href="login.html?next=chat.html">Start chatting</a>
+      <a class="btn lg outline" href="insights.html">Open insights</a>
+    </div>
+  </section>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

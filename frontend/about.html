@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f7a45">
+<meta name="description" content="Sahulat Concierge: a multi-agent AI assistant for home services, doctor visits and policy questions.">
+<title>About · Sahulat Concierge</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="about" data-title="About">
+<main id="page" class="page">
+
+<div class="page-head"><div><h2>About Sahulat Concierge</h2><p>A multi-agent AI concierge built for FemHack 2026 × Sahulat (Option 4).</p></div></div>
+<div class="grid g2">
+  <div class="card pad"><h3>The problem</h3><p class="mut" style="margin-top:8px">Households juggle separate apps and phone calls to book a plumber, see a doctor, understand refund rules and pay safely. Chatbots that "just do things" can double-book, overspend, leak personal data or invent policies.</p></div>
+  <div class="card pad"><h3>The approach</h3><p class="mut" style="margin-top:8px">An orchestrator routes each message to one of three specialist agents. Agents act only through tools, and guardrails are enforced in code: signed confirmation grants, a session spend limit, PII redaction and refusal of unsafe requests.</p></div>
+</div>
+<div class="section-t"><h3>The agents</h3></div>
+<div class="grid g4">
+  <div class="card pad"><div class="ico" style="background:var(--night);color:#fff">SC</div><b>Orchestrator</b><p class="mut sm">Safety gate, language and intent, confirmation state, routing and handoffs.</p></div>
+  <div class="card pad"><div class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.5 2.5-2.2-.5-.5-2.2z"/></svg></div><b>Home Services</b><p class="mut sm">Search providers, check availability, book and cancel.</p></div>
+  <div class="card pad"><div class="ico b"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 22l8.8-8.6a5.5 5.5 0 0 0 0-7.8z"/></svg></div><b>Health Appointments</b><p class="mut sm">Doctors and dentists, with urgent cases escalated to humans.</p></div>
+  <div class="card pad"><div class="ico v"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h10a4 4 0 0 1 4 4v12H8a4 4 0 0 1-4-4z"/><path d="M8 20a4 4 0 0 1-4-4"/></svg></div><b>Policy &amp; Support</b><p class="mut sm">Grounded policy answers, refunds, wallet and complaints.</p></div>
+</div>
+<div class="section-t"><h3>Architecture</h3></div>
+<div class="card pad arch"><img src="assets/architecture.png" alt="Architecture diagram: UI, safety gate, NLU, orchestrator, agents, tools, SQLite storage"></div>
+<div class="section-t"><h3>Tech stack</h3></div>
+<div class="chipset"><span>Python</span><span>Flask</span><span>SQLite</span><span>scikit-learn (TF-IDF)</span><span>Vanilla JS</span><span>Optional Groq LLM</span><span>pytest</span></div>
+<div class="grid g2" style="margin-top:24px">
+  <div class="card pad"><h3>AI tools declaration</h3><p class="mut" style="margin-top:8px">Built with AI coding assistance (Claude Code by Anthropic). At runtime the system is rules-first; an optional LLM only classifies unknown intents and never calls tools or writes user-visible text.</p></div>
+  <div class="card pad"><h3>Known limitations</h3><ul class="lst"><li>Payments are simulated.</li><li>Evaluation covers the deterministic path; the LLM fallback is not evaluated live.</li><li>Rule-based understanding can miss unusual phrasing.</li><li>Demo sign-in only, no real authentication.</li></ul></div>
+</div>
+
+</main>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script>S.ready()</script>
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0f9d58">
+<meta name="description" content="Three steps from request to confirmed booking, and what happens behind the scenes.">
+<title>How it works · Sahulat Concierge</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+<link rel="stylesheet" href="css/landing.css">
+<script>
+  /* progressive enhancement flags: animations only hide content when JS is running */
+  (function(){var d=document.documentElement;d.classList.add('js');
+  try{if(sessionStorage.getItem('sahulat.splash')||matchMedia('(prefers-reduced-motion: reduce)').matches)d.classList.add('nosplash');else sessionStorage.setItem('sahulat.splash','1')}catch(e){d.classList.add('nosplash')}})();
+</script>
+</head>
+<body data-page="how" data-pub="1">
+<div class="orbs" aria-hidden="true"><i class="o1"></i><i class="o2"></i><i class="o3"></i></div>
+
+<main id="page">
+  <section class="p-hero"><span class="eyebrow">How it works</span><h1>Three steps, <em>you stay in control</em></h1><p class="lead">Nothing is booked or charged until you say yes. Everything that happens is saved and traceable.</p></section>
+  <section class="sec tight"><ol class="steps3">
+    <li><span class="num">1</span><h3>Tell us what you need</h3><p>Type naturally, for example "AC repair kal dopahar". The orchestrator understands your language and sends you to the right specialist.</p></li>
+    <li><span class="num">2</span><h3>Choose and confirm</h3><p>Pick a provider and a time slot. You see a clear summary and must say <b>yes</b> before anything is booked or charged.</p></li>
+    <li><span class="num">3</span><h3>Track everything</h3><p>Your bookings, wallet and a full trace of every agent step are saved, and they are still there after the app restarts.</p></li>
+  </ol></section>
+  <section class="sec alt"><div class="two">
+    <div><span class="eyebrow">Behind the scenes</span><h2 class="left" style="margin-top:14px">What happens to each message</h2>
+      <ol class="flow"><li><div><b>Safety gate</b><span>Prompt-injection, PII and unsafe requests are checked first.</span></div></li><li><div><b>Language and intent</b><span>Rules decide the intent; an optional LLM only helps when rules are unsure.</span></div></li><li><div><b>Routing</b><span>The orchestrator hands the turn to the Home, Health or Policy agent.</span></div></li><li><div><b>Tools</b><span>The agent searches providers, checks slots or looks up policy.</span></div></li><li><div><b>Confirmation grant</b><span>Booking and payment run only with a signed grant, issued after your yes.</span></div></li><li><div><b>Save and trace</b><span>Bookings, memory and every step are written to the database.</span></div></li></ol></div>
+    <div class="phone" style="max-width:420px;margin:0 auto"><div class="phone-bar"><span class="dot"></span><b>Sahulat Concierge</b><small>Home Services agent</small></div><div class="phone-body" style="height:auto;min-height:0">
+      <div class="b u pop">I need an electrician in DHA tomorrow</div>
+      <div class="b a pop"><span class="who">Home Services</span>Electrician in DHA, Mon 7 Dec:<div class="opt"><i>1</i> Amna Farooqui · ★ 4.89 · Verified</div><div class="opt"><i>2</i> Faisal Memon · ★ 3.68 · Verified</div></div>
+      <div class="b u pop">1</div>
+      <div class="b a pop"><span class="who">Home Services</span>Please confirm: Electrician, Mon 7 Dec at 17:00.<div class="yn"><span class="y">Yes, confirm</span><span class="n">No</span></div></div>
+      <div class="b u pop">yes</div>
+      <div class="b a pop"><span class="who">Home Services</span>Booked! Your booking ID is SB000001.<br><span class="done">✓ Saved to your bookings</span></div></div></div>
+  </div></section>
+  <section class="final reveal">
+    <h2>See it for yourself</h2>
+    <p>Start a conversation and watch the agent steps as they happen.</p>
+    <div class="cta-row center">
+      <a class="btn lg light" href="login.html?next=chat.html">Start chatting</a>
+      <a class="btn lg outline" href="insights.html">View a live trace</a>
+    </div>
+  </section>
+</main>
+
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

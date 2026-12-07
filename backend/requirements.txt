@@ -1,0 +1,6 @@
+flask>=3.0
+pandas>=2.0
+scikit-learn>=1.3
+requests>=2.31
+gunicorn>=21.2   # production server (Linux hosts such as Render/Railway)
+# optional, only to re-capture screenshots: playwright

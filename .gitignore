@@ -1,0 +1,11 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+backend/storage/*.db
+backend/logs/*.log
+backend/eval/eval.db
+backend/eval/eval.log
+.claude/

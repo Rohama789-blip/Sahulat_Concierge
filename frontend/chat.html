@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#1f7a45">
+<meta name="description" content="Sahulat Concierge: a multi-agent AI assistant for home services, doctor visits and policy questions.">
+<title>Concierge · Sahulat Concierge</title>
+<link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body data-page="chat" data-title="Concierge" data-auth="1">
+<main id="page" class="page chat-page">
+
+<section class="chat-main" aria-label="Conversation">
+  <div class="chat-top" id="agents">
+    <span class="agent orch" data-a="orch">Orchestrator</span><span class="agent home" data-a="home">Home Services</span><span class="agent health" data-a="health">Health</span><span class="agent policy" data-a="policy">Policy &amp; Support</span>
+    <span style="flex:1"></span><button class="btn ghost sm" id="newChat" type="button"><svg class="i" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>New chat</button>
+  </div>
+  <div class="msgs" id="msgs" role="log" aria-live="polite"></div>
+  <div class="confirm" id="confirm" hidden><span><b>Awaiting your confirmation</b> <small id="confirmWhat"></small></span><div class="row"><button class="btn sm" data-reply="yes" type="button">Yes, confirm</button><button class="btn danger sm" data-reply="no" type="button">No, cancel</button></div></div>
+  <div class="chips" id="chips"></div>
+  <form class="composer" id="f" autocomplete="off"><input id="msg" type="text" maxlength="600" placeholder="Type in English or Roman Urdu…" aria-label="Message" enterkeyhint="send"><button class="btn" type="submit" aria-label="Send"><svg class="i" viewBox="0 0 24 24"><path d="M22 2 11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg></button></form>
+</section>
+<aside class="chat-side" aria-label="Session">
+  <h4>Session limit</h4><div class="meter" id="meter"><i></i></div>
+  <div class="kv"><span>Committed</span><span><b id="spent">0</b> / <span id="lim">15,000</span> PKR</span><span>Wallet</span><span><b id="wal">0</b> PKR</span></div>
+  <h4>Context</h4><div class="kv" id="ctx"></div>
+  <h4>Last turn</h4><div id="last" class="sm mut">Send a message to see what the agents did.</div>
+  <a class="btn ghost sm" href="insights.html">Open full trace</a>
+</aside>
+
+</main>
+<script src="js/config.js"></script>
+<script src="js/core.js"></script>
+<script src="js/chat.js"></script>
+</body>
+</html>

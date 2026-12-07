@@ -1,0 +1,10 @@
+{
+  "name": "Sahulat Concierge",
+  "short_name": "Sahulat",
+  "description": "Multi-agent AI concierge for everyday services",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#0f9d58",
+  "icons": [{ "src": "assets/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
