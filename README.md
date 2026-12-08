@@ -18,8 +18,7 @@ The system combines rule-based natural language understanding, optional LLM-assi
 
 | Component        | URL                                                                               |
 | ---------------- | --------------------------------------------------------------------------------- |
-| Live Frontend    | [Visit Application](https://sahulat-concierge-rk.vercel.app/)                     |
-| Backend API      | [Railway Backend](https://sahulatconcierge-production.up.railway.app/)            |
+| Live Demo    | [Visit Application](https://sahulat-concierge-rk.vercel.app/)                     |          
 | API Health Check | [Check API Status](https://sahulatconcierge-production.up.railway.app/api/health) |
 | Source Code      | [GitHub Repository](https://github.com/Rohama789-blip/Sahulat_Concierge)          |
 
