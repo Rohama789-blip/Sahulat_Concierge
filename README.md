@@ -2,7 +2,7 @@
 
 ### A Multi-Agent Conversational AI Platform for Everyday Services
 
-\<p align="center">   \<a href="[https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite">   \<img src="[https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge](https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge)" alt="Deployment"> \</p>
+\<p align="center">   \<a href="[https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python Flask">   \<img src="[https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite">   \<img src="[https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge](https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge)" alt="Deployment"> \</p>
 
 ---
 
@@ -21,12 +21,12 @@ The system combines rule-based natural language understanding, optional LLM-assi
 
 ## Live Application
 
-| Component        | URL                                                                                                                            |
-| ---------------- | ------------------------------------------------------------------------------------------------------------------------------ |
-| Live Frontend    | [https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)                                           |
-| Backend API      | [https://sahulatconcierge-production.up.railway.app/](https://sahulatconcierge-production.up.railway.app/)                     |
-| API Health Check | [https://sahulatconcierge-production.up.railway.app/api/health](https://sahulatconcierge-production.up.railway.app/api/health) |
-| Source Code      | [https://github.com/Rohama789-blip/Sahulat_Concierge](https://github.com/Rohama789-blip/Sahulat_Concierge)                     |
+| Component        | URL                                                                               |
+| ---------------- | --------------------------------------------------------------------------------- |
+| Live Frontend    | [Visit Application](https://sahulat-concierge-rk.vercel.app/)                     |
+| Backend API      | [Railway Backend](https://sahulatconcierge-production.up.railway.app/)            |
+| API Health Check | [Check API Status](https://sahulatconcierge-production.up.railway.app/api/health) |
+| Source Code      | [GitHub Repository](https://github.com/Rohama789-blip/Sahulat_Concierge)          |
 
 ## Key Capabilities
 
@@ -41,45 +41,56 @@ The system combines rule-based natural language understanding, optional LLM-assi
 - **Execution Observability:** Records agent steps and tool calls for inspection.
 - **Safety Controls:** Applies PII redaction, prompt-injection checks, and explicit action confirmation.
 
+---
+
 ## System Architecture
+
+The following architecture illustrates how the user interface, backend API, safety layer, orchestration engine, specialist agents, tools, and database work together.
 
 ```mermaid
 flowchart TD
-    U["User Interface"] --> SG["Safety Gate"]
+    U(["User"]) --> UI["Web Interface<br/>HTML, CSS, JavaScript"]
+    UI --> API["Flask REST API"]
+    API --> SG["Safety Gate & Guardrails"]
     SG --> NLU["Natural Language Understanding"]
-    NLU --> O["Agent Orchestrator"]
+    NLU --> ORC["Agent Orchestrator"]
 
-    O --> HS["Home Services Agent"]
-    O --> HA["Health Appointments Agent"]
-    O --> PS["Policy & Support Agent"]
+    ORC --> HS["Home Services Agent"]
+    ORC --> HA["Health Appointments Agent"]
+    ORC --> PS["Policy & Support Agent"]
 
-    HS --> T["Tool Layer"]
-    HA --> T
-    PS --> T
+    HS --> TL["Tool Execution Layer"]
+    HA --> TL
+    PS --> TL
 
-    T --> DB[("SQLite Database")]
-    T --> FAQ["Policy FAQ Retrieval"]
-    T --> W["Simulated Wallet"]
+    TL --> DB[("SQLite Database")]
+    TL --> FAQ["Policy FAQ Retrieval"]
+    TL --> WAL["Simulated Wallet"]
 
-    O --> TR["Execution Tracing"]
-    TR --> UI["Insights Dashboard"]
+    ORC --> TRACE["Execution Tracing"]
+    TRACE --> INS["Insights Dashboard"]
 
-    DB --> R["Response"]
-    FAQ --> R
-    W --> R
-    R --> U
+    DB --> RESP["Response Generation"]
+    FAQ --> RESP
+    WAL --> RESP
+    RESP --> UI
+
+    style U fill:#d1fae5,stroke:#059669,color:#064e3b
+    style ORC fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    style TL fill:#fef3c7,stroke:#d97706,color:#78350f
+    style DB fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
 ```
 
 ### Request Lifecycle
 
-1. The user submits a request through the web interface.
-2. The safety layer checks for sensitive information and potentially unsafe input.
-3. The NLU layer identifies the intent using deterministic rules, with an optional LLM fallback for unknown intents.
-4. The orchestrator selects the appropriate specialist agent.
-5. The agent invokes the relevant tools.
-6. Write operations require a valid confirmation grant.
-7. Results and relevant state are stored.
-8. The application returns a response and records execution traces.
+1. **User Input:** The user submits a request through the web interface.
+2. **Safety Validation:** The safety layer checks for sensitive information and potentially unsafe input.
+3. **Intent Recognition:** The NLU layer identifies the intent using deterministic rules, with an optional LLM fallback for unknown intents.
+4. **Agent Selection:** The orchestrator selects the appropriate specialist agent.
+5. **Tool Execution:** The selected agent invokes the relevant tools.
+6. **Action Confirmation:** Write operations require a valid confirmation grant.
+7. **Data Persistence:** Results and relevant state are stored.
+8. **Response & Tracing:** The application returns a response and records execution traces.
 
 ## Multi-Agent Design
 
@@ -144,6 +155,8 @@ The application includes 12 user-facing pages.
 | Insights        | Execution traces and evaluation        |
 | About           | Project details and technical overview |
 
+---
+
 ## Repository Structure
 
 ```text
@@ -190,6 +203,8 @@ Sahulat_Concierge/
 │
 └── README.md
 ```
+
+---
 
 ## Getting Started
 
@@ -262,25 +277,28 @@ The application can operate using its rule-based functionality without an LLM AP
 
 Never commit API keys or production secrets to the repository.
 
+---
+
 ## Deployment Architecture
 
 The production application uses separate frontend and backend hosting.
 
-```text
-                 USERS
-                   |
-                   v
-          Vercel Static Frontend
-                   |
-                   | HTTPS API Requests
-                   v
-            Railway Backend
-                   |
-                   v
-          Flask Application
-                   |
-                   v
-             SQLite Database
+```mermaid
+flowchart TD
+    U(["Users"]) --> V["Vercel<br/>Static Frontend"]
+    V -->|"HTTPS API Requests"| R["Railway<br/>Backend Hosting"]
+    R --> F["Flask Application"]
+    F --> A["Agent Orchestrator"]
+    A --> T["Tools & Services"]
+    T --> DB[("SQLite Database")]
+    A --> RESP["API Response"]
+    RESP --> V
+    V --> U
+
+    style U fill:#d1fae5,stroke:#059669,color:#064e3b
+    style V fill:#dbeafe,stroke:#2563eb,color:#1e3a8a
+    style R fill:#fef3c7,stroke:#d97706,color:#78350f
+    style DB fill:#ede9fe,stroke:#7c3aed,color:#4c1d95
 ```
 
 ### Frontend — Vercel
@@ -340,6 +358,8 @@ CORS_ORIGINS=https://sahulat-concierge-rk.vercel.app
 
 Keep `SAHULAT_SECRET` stable across deployments. Changing it can invalidate existing confirmation grants.
 
+---
+
 ## Testing & Evaluation
 
 Run automated tests from the backend directory:
@@ -367,6 +387,8 @@ python -m eval.run_eval
 Evaluation reports and supporting materials are maintained in the `docs/` directory.
 
 These results describe the project's recorded test runs, not a guarantee of production reliability.
+
+---
 
 ## Current Limitations
 
@@ -400,6 +422,8 @@ Potential areas for further development include:
 AI coding assistance was used during development for code, interface, and documentation support. The project author reviewed the implementation.
 
 The runtime architecture is rule-based first. The optional Groq integration is used for unknown-intent classification and is disabled by default. The system uses synthetic Sahulat demonstration data.
+
+---
 
 ## Author & Repository
 
