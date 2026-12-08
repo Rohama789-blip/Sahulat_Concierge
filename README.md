@@ -41,17 +41,12 @@ The system combines rule-based natural language understanding, optional LLM-assi
 
 ## Application Screenshots
 
-### Home Page
-<img src="docs/images/home.png" alt="Home Page" width="500">
+### Home Page                                                    ### AI Concierge Chat
+<img src="docs/images/home.png" alt="Home Page" width="500">     <img src="docs/images/chat.png" alt=" AI Concierge Chat" width="500">     
 
-### AI Concierge Chat
-![AI Chat](docs/images/chat.png)
 
-### Bookings
-![Bookings](docs/images/booking.png)
-
-### About
-![About](docs/images/about.png)
+### Bookings                                                      ### About
+<img src="docs/images/booking.png" alt="Bookings" width="500">    <img src="docs/images/about.png" alt="About" width="500">
 
 ---
 
