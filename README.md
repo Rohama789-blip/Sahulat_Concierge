@@ -61,17 +61,20 @@ All settings are listed in `backend/.env.example` (spend limit, CORS origins, po
 
 The UI is light by default (dark mode is a toggle) and responsive: one modern top navbar and footer on every page, collapsing into a menu on tablets and phones.
 
-## Deployment (frontend and backend are separate)
+## Deployment (frontend on Vercel, backend on Railway)
 
 ```
-backend/   Flask JSON API + SQLite        ->  any Python host (Render, Railway, a VM, Docker)
-frontend/  static HTML/CSS/JS, no build   ->  any static host (Netlify, Vercel, GitHub Pages, S3)
+backend/   Flask JSON API + SQLite   ->  Railway  (root directory: backend)
+frontend/  static HTML/CSS/JS        ->  Vercel   (root directory: frontend, preset: Other)
 ```
 
-1. **Backend**: `pip install -r requirements.txt gunicorn`, then `gunicorn app:app`. Set `SERVE_FRONTEND=0` and `CORS_ORIGINS=https://your-frontend-url`. Use a host with a **persistent disk** for `backend/storage/` (SQLite), since serverless filesystems are ephemeral.
-2. **Frontend**: set the backend URL in `frontend/js/config.js` (`window.SAHULAT_API_BASE = "https://your-api-url"`) and upload the `frontend/` folder.
+1. **Backend (Railway)**: new project from the GitHub repo, set the service **Root Directory** to `backend`. The `Procfile` starts `gunicorn` on Railway's `$PORT`. Variables: `SAHULAT_SECRET` (long random text, never change it later), `LLM_PROVIDER=none`, `SERVE_FRONTEND=0`, `CORS_ORIGINS=https://<your-vercel-app>.vercel.app`. To keep bookings after restarts, add a **Volume** mounted at `/data` and set `SAHULAT_DB=/data/sahulat.db`. Generate a public domain and check `/api/health`.
+2. **Frontend (Vercel)**: set `PROD_API` in `frontend/js/config.js` to the Railway URL, push, then import the repo in Vercel with **Root Directory** `frontend`.
+3. Put the final Vercel URL into `CORS_ORIGINS` on Railway.
 
-This has not been deployed yet; these steps describe how to do it.
+Running both from one server (local or any Python host) also works: `cd backend && python app.py` serves the API and the pages together.
+
+Not deployed yet; these steps describe how to do it.
 
 ## Testing and evaluation
 
