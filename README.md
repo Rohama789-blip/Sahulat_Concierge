@@ -1,129 +1,419 @@
-# Sahulat Concierge
+# Sahulat AI Concierge
 
-**A multi-agent AI concierge for Sahulat, a proposed Pakistani super app for everyday services.**
-It books home services and doctor visits, answers policy questions from the Sahulat FAQ, and handles wallet payments safely, in **English and Roman Urdu**, inside one conversation.
+### A Multi-Agent Conversational AI Platform for Everyday Services
 
-Built for **FemHack 2026 × Sahulat, Task AIDS-F, Option 4 (Multi-agent Sahulat concierge)**.
+\<p align="center">   \<a href="[https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python">   \<img src="[https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite">   \<img src="[https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge](https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge)" alt="Deployment"> \</p>
 
-## What it does
+---
 
-| PDF requirement (Option 4) | Where it lives |
-|---|---|
-| **a. Agents**: orchestrator + 3 specialists (Home Services, Health Appointments, Policy & Support) with clear handoffs | `concierge/orchestrator.py`, `concierge/agents.py` |
-| **b. Tools**: provider search, availability, booking create/cancel, policy retrieval, simulated wallet charge | `concierge/tools.py`, `concierge/policy_rag.py` |
-| **c. Guardrails**: spend limit per session, explicit confirmation before any booking/payment, no PII in logs, refuses unsafe / out-of-scope requests | `concierge/guardrails.py` |
-| **d. Memory**: context across turns (area, language, last service) and persisted booking history | `concierge/db.py` (SQLite) |
-| **e. Evaluation**: 10-scenario eval set (happy paths, missing info, conflicts, adversarial) with pass rate | `eval/`, `docs/EVAL_REPORT.md` |
-| **f. Tracing**: every agent step and tool call is traced and shown in the UI | `concierge/tracing.py`, Trace tab |
+## Overview
 
-**Stretch goals implemented:** Roman Urdu + English, human-in-the-loop handoff (complaints, refunds, urgent medical), cost and latency report per scenario, automated tests (26 pytest tests), justified hybrid AI (rules first, optional LLM fallback only for unknown intents).
+**Sahulat AI Concierge** is a multi-agent conversational AI application designed to simplify access to everyday services through a unified interface.
 
-## Architecture
+Built around the concept of a Pakistani super app, the platform enables users to interact with specialized AI agents for home services, healthcare appointments, and customer support.
 
-![Architecture](sahulat_concierge/docs/architecture.png)
+Instead of navigating multiple service workflows, users can communicate through a single conversational interface. An orchestration layer identifies the user's intent, routes requests to the appropriate specialist agent, and coordinates the required tools.
 
-Message flow: **UI → safety gate (PII redaction, injection checks) → NLU (rules, optional LLM fallback) → orchestrator → specialist agent → tools → SQLite**. Write tools (`create_booking`, `cancel_booking`, `wallet_charge`) only run with an HMAC-signed *confirmation grant*, which is issued only after the user's literal "yes". The tools re-verify the grant themselves, so the model or an agent cannot skip confirmation.
+The system combines rule-based natural language understanding, optional LLM-assisted intent classification, persistent booking records, execution tracing, and confirmation-based safety controls.
 
-## Quick start
+**Project:** FemHack 2026 × Sahulat
+**Challenge:** AIDS-F — Option 4: Multi-Agent Sahulat Concierge
+
+## Live Application
+
+| Component        | URL                                                                                                                            |
+| ---------------- | ------------------------------------------------------------------------------------------------------------------------------ |
+| Live Frontend    | [https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)                                           |
+| Backend API      | [https://sahulatconcierge-production.up.railway.app/](https://sahulatconcierge-production.up.railway.app/)                     |
+| API Health Check | [https://sahulatconcierge-production.up.railway.app/api/health](https://sahulatconcierge-production.up.railway.app/api/health) |
+| Source Code      | [https://github.com/Rohama789-blip/Sahulat_Concierge](https://github.com/Rohama789-blip/Sahulat_Concierge)                     |
+
+## Key Capabilities
+
+- **Multi-Agent Orchestration:** Routes user requests to specialized agents based on detected intent.
+- **Home Services:** Supports provider discovery, availability checks, booking creation, and cancellation.
+- **Healthcare Appointments:** Handles doctor appointment requests and related workflows.
+- **Policy & Support:** Retrieves answers from the Sahulat policy FAQ.
+- **Conversational Interface:** Supports English and Roman Urdu interactions.
+- **Contextual Memory:** Maintains conversation context and persisted booking history.
+- **Wallet Simulation:** Demonstrates wallet charges and session spending limits.
+- **Human-in-the-Loop:** Supports escalation for complaints, refunds, and urgent medical requests.
+- **Execution Observability:** Records agent steps and tool calls for inspection.
+- **Safety Controls:** Applies PII redaction, prompt-injection checks, and explicit action confirmation.
+
+## System Architecture
+
+```mermaid
+flowchart TD
+    U["User Interface"] --> SG["Safety Gate"]
+    SG --> NLU["Natural Language Understanding"]
+    NLU --> O["Agent Orchestrator"]
+
+    O --> HS["Home Services Agent"]
+    O --> HA["Health Appointments Agent"]
+    O --> PS["Policy & Support Agent"]
+
+    HS --> T["Tool Layer"]
+    HA --> T
+    PS --> T
+
+    T --> DB[("SQLite Database")]
+    T --> FAQ["Policy FAQ Retrieval"]
+    T --> W["Simulated Wallet"]
+
+    O --> TR["Execution Tracing"]
+    TR --> UI["Insights Dashboard"]
+
+    DB --> R["Response"]
+    FAQ --> R
+    W --> R
+    R --> U
+```
+
+### Request Lifecycle
+
+1. The user submits a request through the web interface.
+2. The safety layer checks for sensitive information and potentially unsafe input.
+3. The NLU layer identifies the intent using deterministic rules, with an optional LLM fallback for unknown intents.
+4. The orchestrator selects the appropriate specialist agent.
+5. The agent invokes the relevant tools.
+6. Write operations require a valid confirmation grant.
+7. Results and relevant state are stored.
+8. The application returns a response and records execution traces.
+
+## Multi-Agent Design
+
+| Agent                     | Primary Responsibility                           |
+| ------------------------- | ------------------------------------------------ |
+| Orchestrator              | Intent routing, agent coordination, and handoffs |
+| Home Services Agent       | Service discovery, availability, and bookings    |
+| Health Appointments Agent | Doctor appointment workflows                     |
+| Policy & Support Agent    | FAQ retrieval and customer support               |
+
+The orchestrator separates request coordination from domain-specific execution, making the architecture easier to understand and extend.
+
+## Safety & Security
+
+Safety is implemented at both the orchestration and tool-execution layers.
+
+| Control                | Implementation                          |
+| ---------------------- | --------------------------------------- |
+| PII Protection         | Sensitive information redaction in logs |
+| Prompt Injection       | Input checks and guardrails             |
+| Booking Confirmation   | Explicit user confirmation              |
+| Payment Confirmation   | Confirmation grant verification         |
+| Confirmation Integrity | HMAC-signed grants                      |
+| Spending Controls      | Per-session spending limit              |
+| Unsafe Requests        | Refusal and out-of-scope handling       |
+| Observability          | Redacted execution traces               |
+
+**Important:** Booking creation, cancellation, and wallet charge operations require a confirmation grant. The tools independently verify the grant before performing write operations.
+
+## Technology Stack
+
+| Layer                          | Technology                      |
+| ------------------------------ | ------------------------------- |
+| Frontend                       | HTML5, CSS3, JavaScript         |
+| Backend                        | Python, Flask                   |
+| Database                       | SQLite                          |
+| Agent Architecture             | Multi-Agent Orchestration       |
+| Natural Language Understanding | Rule-based intent recognition   |
+| Optional LLM                   | Groq                            |
+| Policy Retrieval               | FAQ-based retrieval             |
+| Security                       | Guardrails, PII Redaction, HMAC |
+| Testing                        | Pytest                          |
+| Frontend Hosting               | Vercel                          |
+| Backend Hosting                | Railway                         |
+
+## Application Modules
+
+The application includes 12 user-facing pages.
+
+| Module          | Description                            |
+| --------------- | -------------------------------------- |
+| Home            | Application overview and navigation    |
+| Services        | Service catalogue and examples         |
+| How It Works    | Workflow explanation                   |
+| Agents          | Agent roles and architecture           |
+| Safety          | Security and guardrail information     |
+| Login           | Demo customer selection                |
+| Concierge Chat  | Conversational AI interface            |
+| Bookings        | Booking history and actions            |
+| Wallet & Memory | Wallet simulation and stored context   |
+| Help Centre     | Searchable policy FAQ                  |
+| Insights        | Execution traces and evaluation        |
+| About           | Project details and technical overview |
+
+## Repository Structure
+
+```text
+Sahulat_Concierge/
+│
+├── backend/
+│   ├── app.py
+│   ├── Procfile
+│   ├── requirements.txt
+│   ├── .env.example
+│   │
+│   ├── concierge/
+│   │   ├── agents.py
+│   │   ├── orchestrator.py
+│   │   ├── tools.py
+│   │   ├── guardrails.py
+│   │   ├── policy_rag.py
+│   │   ├── tracing.py
+│   │   └── db.py
+│   │
+│   ├── data/
+│   ├── eval/
+│   └── tests/
+│
+├── frontend/
+│   ├── index.html
+│   ├── chat.html
+│   ├── services.html
+│   ├── bookings.html
+│   ├── wallet.html
+│   ├── login.html
+│   ├── agents.html
+│   ├── insights.html
+│   ├── help.html
+│   ├── safety.html
+│   ├── about.html
+│   ├── how-it-works.html
+│   │
+│   ├── css/
+│   ├── js/
+│   └── assets/
+│
+├── docs/
+│
+└── README.md
+```
+
+## Getting Started
+
+### Prerequisites
+
+- Python 3.x
+- Git
+- pip
+
+### 1. Clone the Repository
 
 ```bash
 git clone https://github.com/Rohama789-blip/Sahulat_Concierge.git
-cd Sahulat_Concierge/backend
-python3 -m venv .venv && source .venv/bin/activate        # Windows: .venv\Scripts\activate
-pip install -r requirements.txt
-python app.py                                              # API + UI at http://127.0.0.1:5000
+
+cd Sahulat_Concierge
 ```
 
-For local development the backend also serves `../frontend`, so one command runs everything. The app works fully **offline** with no API key. The optional LLM fallback (Groq) is configured with environment variables only (the app does not read `.env` files):
-
-```bash
-export LLM_PROVIDER=groq GROQ_API_KEY=your_key_here        # never commit keys
-```
-
-All settings are listed in `backend/.env.example` (spend limit, CORS origins, port, model).
-
-## The app (12 pages)
-
-| Page | Purpose |
-|---|---|
-| **Home** (`index.html`) | Hero, live stats and links to the pages below |
-| **Services** (`services.html`) | Service cards, example prompts, catalogue with price ranges |
-| **How it works** (`how-it-works.html`) | Three steps, what happens to each message, sample chat |
-| **Agents** (`agents.html`) | Orchestrator + 3 specialists with their tools, architecture diagram |
-| **Safety** (`safety.html`) | Guardrails and how each attack is stopped |
-| **Sign in** (`login.html`) | Pick a demo customer (own area, language, wallet, history) |
-| **Concierge** (`chat.html`) | The multi-agent chat: clickable options, Yes/No confirmation bar, per-reply "how this was handled" steps, live spend meter |
-| **My bookings** (`bookings.html`) | Stored booking history with Pay / Cancel / Refund actions and human-support tickets |
-| **Wallet & memory** (`wallet.html`) | Wallet balance, session spend limit, persisted memory, charges |
-| **Help centre** (`help.html`) | Searchable policy FAQ, with "Ask AI" on every line |
-| **Insights** (`insights.html`) | Live agent trace by turn, the 10-scenario evaluation, redacted logs |
-| **About** (`about.html`) | Architecture diagram, agents, tech stack, AI declaration, limitations |
-
-The UI is light by default (dark mode is a toggle) and responsive: one modern top navbar and footer on every page, collapsing into a menu on tablets and phones.
-
-## Deployment (frontend on Vercel, backend on Railway)
-
-```
-backend/   Flask JSON API + SQLite   ->  Railway  (root directory: backend)
-frontend/  static HTML/CSS/JS        ->  Vercel   (root directory: frontend, preset: Other)
-```
-
-1. **Backend (Railway)**: new project from the GitHub repo, set the service **Root Directory** to `backend`. The `Procfile` starts `gunicorn` on Railway's `$PORT`. Variables: `SAHULAT_SECRET` (long random text, never change it later), `LLM_PROVIDER=none`, `SERVE_FRONTEND=0`, `CORS_ORIGINS=https://<your-vercel-app>.vercel.app`. To keep bookings after restarts, add a **Volume** mounted at `/data` and set `SAHULAT_DB=/data/sahulat.db`. Generate a public domain and check `/api/health`.
-2. **Frontend (Vercel)**: set `PROD_API` in `frontend/js/config.js` to the Railway URL, push, then import the repo in Vercel with **Root Directory** `frontend`.
-3. Put the final Vercel URL into `CORS_ORIGINS` on Railway.
-
-Running both from one server (local or any Python host) also works: `cd backend && python app.py` serves the API and the pages together.
-
-Not deployed yet; these steps describe how to do it.
-
-## Testing and evaluation
+### 2. Navigate to Backend
 
 ```bash
 cd backend
-python -m pytest -q          # 26 tests: core logic + HTTP API
-python -m eval.run_eval      # 10-scenario eval, rewrites docs/EVAL_REPORT.md and eval/results.json
 ```
 
-| Check | Result |
-|---|---|
-| 10-scenario eval | **10/10 pass, 103/103 assertions** (`docs/EVAL_REPORT.md`) |
-| Unit and API tests | **26/26 pass** (`tests/`) |
-| Test table (normal, invalid, edge) | `docs/TEST_TABLE.md` |
-| Log and trace samples | `docs/log_sample.txt`, `docs/trace_sample.txt` |
+### 3. Create a Virtual Environment
 
-## Project layout
+**Windows:**
 
-```
-Sahulat_Concierge/
-  backend/               Flask API, agents and storage
-    app.py               JSON API (+ optional dev serving of ../frontend)
-    concierge/           agents, orchestrator, tools, guardrails, NLU, policy RAG, SQLite, tracing, LLM fallback
-    data/                synthetic Sahulat Data Pack
-    eval/                10 scenarios + runner
-    tests/               pytest suite (core + API)
-    requirements.txt, .env.example
-  frontend/              static app, 12 pages, no build step
-    *.html, css/app.css, js/core.js + one js file per page, assets/
-  docs/                  synopsis, architecture, eval report, test table, viva guide, screenshots
+```powershell
+python -m venv .venv
+.venv\Scripts\activate
 ```
 
-## AI tools declaration
+**Linux / macOS:**
 
-As required by the event rules: this project was built with **AI coding assistance (Claude Code by Anthropic)** for code, UI and documentation. The author reviewed the code and can explain it (see `docs/VIVA_GUIDE.md`). At runtime the system is rule-based first; an LLM (Groq, optional, off by default) is only used to classify an *unknown* intent and never calls tools or writes user-visible text. Data used is the synthetic Sahulat Data Pack only.
+```bash
+python3 -m venv .venv
+source .venv/bin/activate
+```
 
-## Known limitations (reported honestly)
+### 4. Install Dependencies
 
-- The eval measures the **deterministic rules path**. The optional LLM fallback is unit-tested with a mock but was **not evaluated against a live model**.
-- The 10 scenarios are written by the author; they prove the guardrails and flows work, not open-ended language coverage. Understanding is regex/rule based, so unusual phrasing may fall back to "I did not understand".
-- Payments are **simulated** (wallet ledger in SQLite). There is no real payment gateway.
-- Availability data covers 6–12 Dec 2026, so the app anchors "today" inside that window outside of it.
-- Policy answers are **extractive** (quoted from the FAQ), not generated, so they are accurate but terse.
-- Sessions are held in process memory with state mirrored in SQLite; it targets a single server and is **not deployed** (no hosted URL). SQLite storage is not suitable for serverless hosting.
-- No authentication: the customer is chosen from a dropdown (demo only).
+```bash
+pip install -r requirements.txt
+```
 
-## Deliverables checklist
+### 5. Run the Application
 
-- [x] One-page synopsis: `docs/SYNOPSIS.md`
-- [x] README, `requirements.txt`, architecture diagram, test table, log sample
-- [x] Option 4 eval report with pass rate and trace screenshots: `docs/EVAL_REPORT.md`, `docs/screenshots/`
-- [x] 8-slide deck: `docs/Sahulat_Concierge_Slides.pptx` (fill in the presenter name on slide 1; the 3-minute live demo is yours to rehearse)
+```bash
+python app.py
+```
+
+Open the application:
+
+[http://127.0.0.1:5000](http://127.0.0.1:5000)
+
+The backend also serves the frontend during local development, allowing the application to run through a single local server.
+
+### Optional LLM Configuration
+
+The application supports an optional Groq integration for unknown-intent classification.
+
+Configure the environment variables in your deployment environment:
+
+```env
+LLM_PROVIDER=groq
+GROQ_API_KEY=your_groq_api_key
+```
+
+The application can operate using its rule-based functionality without an LLM API key.
+
+Never commit API keys or production secrets to the repository.
+
+## Deployment Architecture
+
+The production application uses separate frontend and backend hosting.
+
+```text
+                 USERS
+                   |
+                   v
+          Vercel Static Frontend
+                   |
+                   | HTTPS API Requests
+                   v
+            Railway Backend
+                   |
+                   v
+          Flask Application
+                   |
+                   v
+             SQLite Database
+```
+
+### Frontend — Vercel
+
+| Setting           | Value                           |
+| ----------------- | ------------------------------- |
+| Repository        | Sahulat_Concierge               |
+| Root Directory    | frontend                        |
+| Framework Preset  | Other                           |
+| Build Command     | Not required                    |
+| Output Directory  | .                               |
+| Production Domain | sahulat-concierge-rk.vercel.app |
+
+### Backend — Railway
+
+| Setting           | Value                                      |
+| ----------------- | ------------------------------------------ |
+| Repository        | Sahulat_Concierge                          |
+| Root Directory    | backend                                    |
+| Framework         | Flask / Python                             |
+| Server            | Gunicorn via Procfile                      |
+| Production Domain | sahulatconcierge-production.up.railway.app |
+
+### API Configuration
+
+File: `frontend/js/config.js`
+
+```javascript
+const PROD_API = "https://sahulatconcierge-production.up.railway.app";
+```
+
+The frontend uses this configuration to communicate with the deployed backend.
+
+### Railway Environment Configuration
+
+Review `backend/.env.example` and configure the required environment variables in Railway.
+
+Important deployment settings include:
+
+- `SAHULAT_SECRET`
+- `CORS_ORIGINS`
+- `SERVE_FRONTEND=0`
+- `LLM_PROVIDER=none` when the optional LLM is not required
+- `SAHULAT_DB` when using a persistent database volume
+
+For persistent SQLite storage, attach a Railway Volume and configure the database path, for example:
+
+```env
+SAHULAT_DB=/data/sahulat.db
+```
+
+Configure `CORS_ORIGINS` with the exact deployed frontend origin:
+
+```env
+CORS_ORIGINS=https://sahulat-concierge-rk.vercel.app
+```
+
+Keep `SAHULAT_SECRET` stable across deployments. Changing it can invalidate existing confirmation grants.
+
+## Testing & Evaluation
+
+Run automated tests from the backend directory:
+
+```bash
+python -m pytest -q
+```
+
+Run the evaluation suite:
+
+```bash
+python -m eval.run_eval
+```
+
+### Recorded Project Evaluation
+
+| Evaluation Area        |  Result |
+| ---------------------- | ------: |
+| Evaluation Scenarios   |      10 |
+| Evaluation Assertions  |     103 |
+| Automated Pytest Tests |      26 |
+| Scenario Pass Rate     |   10/10 |
+| Assertion Pass Rate    | 103/103 |
+
+Evaluation reports and supporting materials are maintained in the `docs/` directory.
+
+These results describe the project's recorded test runs, not a guarantee of production reliability.
+
+## Current Limitations
+
+The project is a functional prototype and demonstration of multi-agent service orchestration.
+
+- Wallet transactions are simulated; no real payment gateway is connected.
+- Login uses demo customer selection rather than production authentication.
+- The optional Groq integration is disabled by default.
+- Intent recognition primarily relies on deterministic rules and patterns.
+- The LLM fallback is not evaluated against a live model in the recorded evaluation.
+- Policy answers are extracted from the FAQ rather than generated freely.
+- Availability data is limited to the supplied demonstration dataset.
+- The application targets a single backend server; in-memory sessions are not designed for horizontal scaling.
+- SQLite requires persistent storage configuration on Railway to retain data across service replacement or redeployment.
+
+## Future Roadmap
+
+Potential areas for further development include:
+
+- Production authentication and authorization.
+- Integration with real payment gateways.
+- Scalable persistent database infrastructure.
+- Improved multilingual natural language understanding.
+- Real-time service provider integrations.
+- Distributed session management.
+- Expanded evaluation datasets and monitoring.
+- Production-grade observability and alerting.
+
+## AI Development Disclosure
+
+AI coding assistance was used during development for code, interface, and documentation support. The project author reviewed the implementation.
+
+The runtime architecture is rule-based first. The optional Groq integration is used for unknown-intent classification and is disabled by default. The system uses synthetic Sahulat demonstration data.
+
+## Author & Repository
+
+**Author:** Rohama789-blip
+
+**GitHub Repository:**
+[https://github.com/Rohama789-blip/Sahulat_Concierge](https://github.com/Rohama789-blip/Sahulat_Concierge)
+
+**Live Application:**
+[https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)
+
+---
+
+\<p align="center">
+&#x20; \<strong>Sahulat AI Concierge\</strong>\<br>
+&#x20; Making everyday services simpler through conversational AI.
+\</p>
