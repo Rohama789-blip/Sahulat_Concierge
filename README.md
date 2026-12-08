@@ -2,8 +2,6 @@
 
 ### A Multi-Agent Conversational AI Platform for Everyday Services
 
-\<p align="center">   \<a href="[https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)">     \<img src="[https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge](https://img.shields.io/badge/Live%20Demo-Visit%20Application-16A34A?style=for-the-badge)" alt="Live Demo">   \</a>   \<img src="[https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-Flask-3776AB?style=for-the-badge\&logo=python\&logoColor=white)" alt="Python Flask">   \<img src="[https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black](https://img.shields.io/badge/Frontend-JavaScript-F7DF1E?style=for-the-badge\&logo=javascript\&logoColor=black)" alt="JavaScript">   \<img src="[https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white](https://img.shields.io/badge/Database-SQLite-003B57?style=for-the-badge\&logo=sqlite\&logoColor=white)" alt="SQLite">   \<img src="[https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge](https://img.shields.io/badge/Deployment-Vercel%20%2B%20Railway-000000?style=for-the-badge)" alt="Deployment"> \</p>
-
 ---
 
 ## Overview
