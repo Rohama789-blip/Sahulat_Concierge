@@ -434,8 +434,3 @@ The runtime architecture is rule-based first. The optional Groq integration is u
 [https://sahulat-concierge-rk.vercel.app/](https://sahulat-concierge-rk.vercel.app/)
 
 ---
-
-\<p align="center">
-&#x20; \<strong>Sahulat AI Concierge\</strong>\<br>
-&#x20; Making everyday services simpler through conversational AI.
-\</p>
