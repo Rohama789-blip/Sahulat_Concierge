@@ -14,9 +14,6 @@ Instead of navigating multiple service workflows, users can communicate through 
 
 The system combines rule-based natural language understanding, optional LLM-assisted intent classification, persistent booking records, execution tracing, and confirmation-based safety controls.
 
-**Project:** FemHack 2026 × Sahulat
-**Challenge:** AIDS-F — Option 4: Multi-Agent Sahulat Concierge
-
 ## Live Application
 
 | Component        | URL                                                                               |
@@ -38,6 +35,23 @@ The system combines rule-based natural language understanding, optional LLM-assi
 - **Human-in-the-Loop:** Supports escalation for complaints, refunds, and urgent medical requests.
 - **Execution Observability:** Records agent steps and tool calls for inspection.
 - **Safety Controls:** Applies PII redaction, prompt-injection checks, and explicit action confirmation.
+
+---
+
+
+## Application Screenshots
+
+### Home Page
+![Home Page](docs/images/home.png)
+
+### AI Concierge Chat
+![AI Chat](docs/images/chat.png)
+
+### Bookings
+![Bookings](docs/images/bookings.png)
+
+### About
+![About](docs/images/about.png)
 
 ---
 
@@ -425,7 +439,7 @@ The runtime architecture is rule-based first. The optional Groq integration is u
 
 ## Author & Repository
 
-**Author:** Rohama789-blip
+**Author:** Rohama Kulsoom
 
 **GitHub Repository:**
 [https://github.com/Rohama789-blip/Sahulat_Concierge](https://github.com/Rohama789-blip/Sahulat_Concierge)
